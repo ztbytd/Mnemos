@@ -1,0 +1,2560 @@
+{
+  "name": "mnemos-dev50",
+  "version": "0.1-dev",
+  "description": "50题全流程开发测试，覆盖六类记忆场景；由虚构事件组成。",
+  "write_events": [
+    {
+      "event_id": "dev50-simple_recall-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-01",
+      "session_id": "dev50-simple_recall-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我现在养的猫叫栗子。"
+      },
+      "timestamp": "2026-03-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-01-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-01",
+      "session_id": "dev50-simple_recall-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "昨天给阳台换了窗帘。"
+      },
+      "timestamp": "2026-03-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-02",
+      "session_id": "dev50-simple_recall-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我日常写笔记用 Obsidian。"
+      },
+      "timestamp": "2026-03-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-02-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-02",
+      "session_id": "dev50-simple_recall-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "周末去给自行车打气。"
+      },
+      "timestamp": "2026-03-06T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-03",
+      "session_id": "dev50-simple_recall-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我平时喝咖啡更喜欢燕麦拿铁。"
+      },
+      "timestamp": "2026-03-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-03-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-03",
+      "session_id": "dev50-simple_recall-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "最近在整理旧照片。"
+      },
+      "timestamp": "2026-03-10T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-04",
+      "session_id": "dev50-simple_recall-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我这学期在学西班牙语。"
+      },
+      "timestamp": "2026-03-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-04-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-04",
+      "session_id": "dev50-simple_recall-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "今天整理了厨房抽屉。"
+      },
+      "timestamp": "2026-03-14T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-05",
+      "session_id": "dev50-simple_recall-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我家阳台种的是迷迭香。"
+      },
+      "timestamp": "2026-03-17T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-05-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-05",
+      "session_id": "dev50-simple_recall-05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "这周计划清洗地毯。"
+      },
+      "timestamp": "2026-03-18T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-06",
+      "session_id": "dev50-simple_recall-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近在读《海边的卡夫卡》。"
+      },
+      "timestamp": "2026-03-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-06-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-06",
+      "session_id": "dev50-simple_recall-06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "下班路上买了面包。"
+      },
+      "timestamp": "2026-03-22T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-07",
+      "session_id": "dev50-simple_recall-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我今年的旅行目的地定在厦门。"
+      },
+      "timestamp": "2026-03-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-07-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-07",
+      "session_id": "dev50-simple_recall-07-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我把办公桌整理好了。"
+      },
+      "timestamp": "2026-03-26T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-08",
+      "session_id": "dev50-simple_recall-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我画草图通常用 Procreate。"
+      },
+      "timestamp": "2026-03-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-simple_recall-08-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-08",
+      "session_id": "dev50-simple_recall-08-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "昨天在整理衣柜。"
+      },
+      "timestamp": "2026-03-30T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-01",
+      "session_id": "dev50-multi_hop-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "云杉报告最后要交付到合肥。"
+      },
+      "timestamp": "2026-04-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-01-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-01",
+      "session_id": "dev50-multi_hop-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项琥珀看板则交付到贵阳。"
+      },
+      "timestamp": "2026-04-03T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-01-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-01",
+      "session_id": "dev50-multi_hop-01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "琥珀看板由罗简负责。"
+      },
+      "timestamp": "2026-04-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-01-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-01",
+      "session_id": "dev50-multi_hop-01-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "云杉报告的负责人是顾宁。"
+      },
+      "timestamp": "2026-04-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-02",
+      "session_id": "dev50-multi_hop-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "晨星页面最后要交付到泉州。"
+      },
+      "timestamp": "2026-04-06T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-02-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-02",
+      "session_id": "dev50-multi_hop-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项松涛手册则交付到宁波。"
+      },
+      "timestamp": "2026-04-07T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-02-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-02",
+      "session_id": "dev50-multi_hop-02-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "松涛手册由赵岚负责。"
+      },
+      "timestamp": "2026-04-08T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-02-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-02",
+      "session_id": "dev50-multi_hop-02-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "晨星页面的负责人是叶青。"
+      },
+      "timestamp": "2026-04-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-03",
+      "session_id": "dev50-multi_hop-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "蓝桥方案最后要交付到济南。"
+      },
+      "timestamp": "2026-04-10T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-03-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-03",
+      "session_id": "dev50-multi_hop-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项星河图册则交付到昆明。"
+      },
+      "timestamp": "2026-04-11T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-03-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-03",
+      "session_id": "dev50-multi_hop-03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "星河图册由何越负责。"
+      },
+      "timestamp": "2026-04-12T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-03-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-03",
+      "session_id": "dev50-multi_hop-03-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "蓝桥方案的负责人是沈宜。"
+      },
+      "timestamp": "2026-04-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-04",
+      "session_id": "dev50-multi_hop-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "北岸原型最后要交付到南昌。"
+      },
+      "timestamp": "2026-04-14T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-04-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-04",
+      "session_id": "dev50-multi_hop-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项云雀展板则交付到银川。"
+      },
+      "timestamp": "2026-04-15T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-04-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-04",
+      "session_id": "dev50-multi_hop-04-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "云雀展板由苏禾负责。"
+      },
+      "timestamp": "2026-04-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-04-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-04",
+      "session_id": "dev50-multi_hop-04-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "北岸原型的负责人是许川。"
+      },
+      "timestamp": "2026-04-17T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-05",
+      "session_id": "dev50-multi_hop-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "秋水清单最后要交付到福州。"
+      },
+      "timestamp": "2026-04-18T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-05-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-05",
+      "session_id": "dev50-multi_hop-05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项青石页面则交付到大连。"
+      },
+      "timestamp": "2026-04-19T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-05-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-05",
+      "session_id": "dev50-multi_hop-05-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "青石页面由夏瑜负责。"
+      },
+      "timestamp": "2026-04-20T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-05-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-05",
+      "session_id": "dev50-multi_hop-05-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "秋水清单的负责人是邵文。"
+      },
+      "timestamp": "2026-04-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-06",
+      "session_id": "dev50-multi_hop-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "木槿画册最后要交付到苏州。"
+      },
+      "timestamp": "2026-04-22T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-06-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-06",
+      "session_id": "dev50-multi_hop-06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项白鹭周报则交付到西宁。"
+      },
+      "timestamp": "2026-04-23T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-06-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-06",
+      "session_id": "dev50-multi_hop-06-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "白鹭周报由陆洋负责。"
+      },
+      "timestamp": "2026-04-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-06-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-06",
+      "session_id": "dev50-multi_hop-06-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "木槿画册的负责人是韩星。"
+      },
+      "timestamp": "2026-04-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-07",
+      "session_id": "dev50-multi_hop-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "远山脚本最后要交付到太原。"
+      },
+      "timestamp": "2026-04-26T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-07-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-07",
+      "session_id": "dev50-multi_hop-07-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项浮光台账则交付到珠海。"
+      },
+      "timestamp": "2026-04-27T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-07-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-07",
+      "session_id": "dev50-multi_hop-07-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "浮光台账由齐悦负责。"
+      },
+      "timestamp": "2026-04-28T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-07-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-07",
+      "session_id": "dev50-multi_hop-07-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "远山脚本的负责人是郑南。"
+      },
+      "timestamp": "2026-04-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-08",
+      "session_id": "dev50-multi_hop-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "银杏模块最后要交付到长沙。"
+      },
+      "timestamp": "2026-04-30T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-08-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-08",
+      "session_id": "dev50-multi_hop-08-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另一项浅湾指南则交付到烟台。"
+      },
+      "timestamp": "2026-05-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-08-event-3",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-08",
+      "session_id": "dev50-multi_hop-08-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "浅湾指南由唐语负责。"
+      },
+      "timestamp": "2026-05-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-multi_hop-08-event-4",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-08",
+      "session_id": "dev50-multi_hop-08-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "银杏模块的负责人是林翎。"
+      },
+      "timestamp": "2026-05-03T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-01",
+      "session_id": "dev50-temporal-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "读书会地点原来是一楼阅览室。"
+      },
+      "timestamp": "2026-05-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-01-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-01",
+      "session_id": "dev50-temporal-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在读书会地点改为三楼活动室，之前的安排作废。"
+      },
+      "timestamp": "2026-05-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-02",
+      "session_id": "dev50-temporal-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "培训签到时间原来是周二上午。"
+      },
+      "timestamp": "2026-05-08T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-02-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-02",
+      "session_id": "dev50-temporal-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在培训签到时间改为周四下午，之前的安排作废。"
+      },
+      "timestamp": "2026-05-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-03",
+      "session_id": "dev50-temporal-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "样稿审核人原来是顾老师。"
+      },
+      "timestamp": "2026-05-12T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-03-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-03",
+      "session_id": "dev50-temporal-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在样稿审核人改为莫老师，之前的安排作废。"
+      },
+      "timestamp": "2026-05-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-04",
+      "session_id": "dev50-temporal-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "摄影课教室原来是北楼205。"
+      },
+      "timestamp": "2026-05-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-04-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-04",
+      "session_id": "dev50-temporal-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在摄影课教室改为东楼309，之前的安排作废。"
+      },
+      "timestamp": "2026-05-17T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-05",
+      "session_id": "dev50-temporal-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展板安装日期原来是5月12日。"
+      },
+      "timestamp": "2026-05-20T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-05-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-05",
+      "session_id": "dev50-temporal-05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在展板安装日期改为5月19日，之前的安排作废。"
+      },
+      "timestamp": "2026-05-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-06",
+      "session_id": "dev50-temporal-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "例会主持人原来是袁薇。"
+      },
+      "timestamp": "2026-05-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-06-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-06",
+      "session_id": "dev50-temporal-06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在例会主持人改为程知，之前的安排作废。"
+      },
+      "timestamp": "2026-05-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-07",
+      "session_id": "dev50-temporal-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "志愿者集合地点原来是南门广场。"
+      },
+      "timestamp": "2026-05-28T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-07-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-07",
+      "session_id": "dev50-temporal-07-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在志愿者集合地点改为西门大厅，之前的安排作废。"
+      },
+      "timestamp": "2026-05-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-08",
+      "session_id": "dev50-temporal-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "设计稿提交时间原来是周三中午。"
+      },
+      "timestamp": "2026-06-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-temporal-08-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-08",
+      "session_id": "dev50-temporal-08-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "现在设计稿提交时间改为周五傍晚，之前的安排作废。"
+      },
+      "timestamp": "2026-06-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-01",
+      "session_id": "dev50-conflict-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到通勤路线，我以前更喜欢滨河路。"
+      },
+      "timestamp": "2026-06-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-01-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-01",
+      "session_id": "dev50-conflict-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的通勤路线偏好变了，现在更喜欢梧桐街，不再首选滨河路。"
+      },
+      "timestamp": "2026-06-06T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-02",
+      "session_id": "dev50-conflict-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到听播客的方式，我以前更喜欢边走边听。"
+      },
+      "timestamp": "2026-06-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-02-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-02",
+      "session_id": "dev50-conflict-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的听播客的方式偏好变了，现在更喜欢睡前听，不再首选边走边听。"
+      },
+      "timestamp": "2026-06-10T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-03",
+      "session_id": "dev50-conflict-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到做笔记的工具，我以前更喜欢纸质本。"
+      },
+      "timestamp": "2026-06-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-03-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-03",
+      "session_id": "dev50-conflict-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的做笔记的工具偏好变了，现在更喜欢平板，不再首选纸质本。"
+      },
+      "timestamp": "2026-06-14T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-04",
+      "session_id": "dev50-conflict-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到周末运动项目，我以前更喜欢游泳。"
+      },
+      "timestamp": "2026-06-17T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-04-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-04",
+      "session_id": "dev50-conflict-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的周末运动项目偏好变了，现在更喜欢羽毛球，不再首选游泳。"
+      },
+      "timestamp": "2026-06-18T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-05",
+      "session_id": "dev50-conflict-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到阅读新闻的渠道，我以前更喜欢纸质报纸。"
+      },
+      "timestamp": "2026-06-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-05-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-05",
+      "session_id": "dev50-conflict-05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的阅读新闻的渠道偏好变了，现在更喜欢手机应用，不再首选纸质报纸。"
+      },
+      "timestamp": "2026-06-22T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-06",
+      "session_id": "dev50-conflict-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到早餐饮品，我以前更喜欢豆浆。"
+      },
+      "timestamp": "2026-06-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-06-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-06",
+      "session_id": "dev50-conflict-06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的早餐饮品偏好变了，现在更喜欢热牛奶，不再首选豆浆。"
+      },
+      "timestamp": "2026-06-26T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-07",
+      "session_id": "dev50-conflict-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到拍照设备，我以前更喜欢手机。"
+      },
+      "timestamp": "2026-06-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-07-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-07",
+      "session_id": "dev50-conflict-07-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的拍照设备偏好变了，现在更喜欢相机，不再首选手机。"
+      },
+      "timestamp": "2026-06-30T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-08",
+      "session_id": "dev50-conflict-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到学习视频形式，我以前更喜欢直播。"
+      },
+      "timestamp": "2026-07-03T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-conflict-08-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-08",
+      "session_id": "dev50-conflict-08-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我的学习视频形式偏好变了，现在更喜欢录播，不再首选直播。"
+      },
+      "timestamp": "2026-07-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-01",
+      "session_id": "dev50-update-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "读书会地点之前是旧馆大厅。"
+      },
+      "timestamp": "2026-07-07T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-01-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-01",
+      "session_id": "dev50-update-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：读书会地点现在是新馆二层，原来的旧馆大厅不再生效。"
+      },
+      "timestamp": "2026-07-08T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-02",
+      "session_id": "dev50-update-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "资料提交邮箱之前是oldbox@example.test。"
+      },
+      "timestamp": "2026-07-11T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-02-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-02",
+      "session_id": "dev50-update-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：资料提交邮箱现在是newbox@example.test，原来的oldbox@example.test不再生效。"
+      },
+      "timestamp": "2026-07-12T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-03",
+      "session_id": "dev50-update-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "海报校对人之前是董岚。"
+      },
+      "timestamp": "2026-07-15T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-03-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-03",
+      "session_id": "dev50-update-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：海报校对人现在是白羽，原来的董岚不再生效。"
+      },
+      "timestamp": "2026-07-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-04",
+      "session_id": "dev50-update-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "合唱排练教室之前是音乐楼101。"
+      },
+      "timestamp": "2026-07-19T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-04-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-04",
+      "session_id": "dev50-update-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：合唱排练教室现在是音乐楼303，原来的音乐楼101不再生效。"
+      },
+      "timestamp": "2026-07-20T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-05",
+      "session_id": "dev50-update-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "项目展示日期之前是6月8日。"
+      },
+      "timestamp": "2026-07-23T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-05-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-05",
+      "session_id": "dev50-update-05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：项目展示日期现在是6月15日，原来的6月8日不再生效。"
+      },
+      "timestamp": "2026-07-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-06",
+      "session_id": "dev50-update-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "快递收件点之前是南门驿站。"
+      },
+      "timestamp": "2026-07-27T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-06-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-06",
+      "session_id": "dev50-update-06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：快递收件点现在是东门驿站，原来的南门驿站不再生效。"
+      },
+      "timestamp": "2026-07-28T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-07",
+      "session_id": "dev50-update-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "小组联络人之前是梁澈。"
+      },
+      "timestamp": "2026-07-31T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-07-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-07",
+      "session_id": "dev50-update-07-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：小组联络人现在是彭月，原来的梁澈不再生效。"
+      },
+      "timestamp": "2026-08-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-08",
+      "session_id": "dev50-update-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "器材借用窗口之前是一号窗口。"
+      },
+      "timestamp": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-update-08-event-2",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-08",
+      "session_id": "dev50-update-08-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到变更通知：器材借用窗口现在是三号窗口，原来的一号窗口不再生效。"
+      },
+      "timestamp": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-01-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-01",
+      "session_id": "dev50-abstention-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我正在准备一场读书分享会。"
+      },
+      "timestamp": "2026-08-08T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-02-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-02",
+      "session_id": "dev50-abstention-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我昨天坐火车去了杭州。"
+      },
+      "timestamp": "2026-08-12T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-03-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-03",
+      "session_id": "dev50-abstention-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我把毕业照放进电脑文件夹了。"
+      },
+      "timestamp": "2026-08-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-04-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-04",
+      "session_id": "dev50-abstention-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我打算给朋友寄一张明信片。"
+      },
+      "timestamp": "2026-08-20T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-05-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-05",
+      "session_id": "dev50-abstention-05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我今天看了一个摄影展。"
+      },
+      "timestamp": "2026-08-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-06-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-06",
+      "session_id": "dev50-abstention-06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我预约了周末去看话剧。"
+      },
+      "timestamp": "2026-08-28T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-07-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-07",
+      "session_id": "dev50-abstention-07-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我在制作一份课程海报。"
+      },
+      "timestamp": "2026-09-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-08-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-08",
+      "session_id": "dev50-abstention-08-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我开始整理上个月的采购单。"
+      },
+      "timestamp": "2026-09-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-09-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-09",
+      "session_id": "dev50-abstention-09-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我给新电脑装好了常用软件。"
+      },
+      "timestamp": "2026-09-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "dev50-abstention-10-event-1",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-10",
+      "session_id": "dev50-abstention-10-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我今天去图书馆借了一本书。"
+      },
+      "timestamp": "2026-09-13T00:00:00+00:00"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "dev50-simple_recall-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-01",
+      "query_text": "我养的猫叫什么？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-03T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "栗子"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "栗子"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-01-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-02",
+      "query_text": "我平时用什么写笔记？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-07T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "Obsidian"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "Obsidian"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-02-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-03",
+      "query_text": "我喜欢喝哪种咖啡？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-11T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "燕麦拿铁"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "燕麦拿铁"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-03-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-04",
+      "query_text": "我这学期在学什么语言？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-15T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "西班牙语"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "西班牙语"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-04-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-05",
+      "query_text": "我阳台种了什么？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-19T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "迷迭香"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "迷迭香"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-05-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-06",
+      "query_text": "我最近在读哪本书？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-23T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "海边的卡夫卡"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "海边的卡夫卡"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-06-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-07",
+      "query_text": "我今年打算去哪个城市旅行？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-27T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "厦门"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "厦门"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-07-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-simple_recall-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-simple_recall-08",
+      "query_text": "我画草图用什么工具？",
+      "scenario": "simple_recall",
+      "as_of": "2026-03-31T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "Procreate"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "Procreate"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-simple_recall-08-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-01",
+      "query_text": "之前说交付到合肥的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-06T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "云杉报告",
+          "合肥"
+        ],
+        [
+          "云杉报告",
+          "顾宁"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "顾宁"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-01-event-1",
+          "dev50-multi_hop-01-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-02",
+      "query_text": "之前说交付到泉州的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-10T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "晨星页面",
+          "泉州"
+        ],
+        [
+          "晨星页面",
+          "叶青"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "叶青"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-02-event-1",
+          "dev50-multi_hop-02-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-03",
+      "query_text": "之前说交付到济南的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-14T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "蓝桥方案",
+          "济南"
+        ],
+        [
+          "蓝桥方案",
+          "沈宜"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "沈宜"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-03-event-1",
+          "dev50-multi_hop-03-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-04",
+      "query_text": "之前说交付到南昌的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-18T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "北岸原型",
+          "南昌"
+        ],
+        [
+          "北岸原型",
+          "许川"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "许川"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-04-event-1",
+          "dev50-multi_hop-04-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-05",
+      "query_text": "之前说交付到福州的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-22T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "秋水清单",
+          "福州"
+        ],
+        [
+          "秋水清单",
+          "邵文"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "邵文"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-05-event-1",
+          "dev50-multi_hop-05-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-06",
+      "query_text": "之前说交付到苏州的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-26T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "木槿画册",
+          "苏州"
+        ],
+        [
+          "木槿画册",
+          "韩星"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "韩星"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-06-event-1",
+          "dev50-multi_hop-06-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-07",
+      "query_text": "之前说交付到太原的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-04-30T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "远山脚本",
+          "太原"
+        ],
+        [
+          "远山脚本",
+          "郑南"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "郑南"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-07-event-1",
+          "dev50-multi_hop-07-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-multi_hop-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-multi_hop-08",
+      "query_text": "之前说交付到长沙的项目，负责人是谁？",
+      "scenario": "multi_hop",
+      "as_of": "2026-05-04T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "银杏模块",
+          "长沙"
+        ],
+        [
+          "银杏模块",
+          "林翎"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "林翎"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-multi_hop-08-event-1",
+          "dev50-multi_hop-08-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-01",
+      "query_text": "调整以前，读书会地点是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-06T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "读书会地点",
+          "一楼阅览室"
+        ],
+        [
+          "读书会地点",
+          "三楼活动室"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "一楼阅览室"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-01-event-1",
+          "dev50-temporal-01-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-02",
+      "query_text": "调整以前，培训签到时间是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-10T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "培训签到时间",
+          "周二上午"
+        ],
+        [
+          "培训签到时间",
+          "周四下午"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "周二上午"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-02-event-1",
+          "dev50-temporal-02-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-03",
+      "query_text": "调整以前，样稿审核人是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-14T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "样稿审核人",
+          "顾老师"
+        ],
+        [
+          "样稿审核人",
+          "莫老师"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "顾老师"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-03-event-1",
+          "dev50-temporal-03-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-04",
+      "query_text": "调整以前，摄影课教室是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-18T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "摄影课教室",
+          "北楼205"
+        ],
+        [
+          "摄影课教室",
+          "东楼309"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "北楼205"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-04-event-1",
+          "dev50-temporal-04-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-05",
+      "query_text": "调整以前，展板安装日期是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-22T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "展板安装日期",
+          "5月12日"
+        ],
+        [
+          "展板安装日期",
+          "5月19日"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "5月12日"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-05-event-1",
+          "dev50-temporal-05-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-06",
+      "query_text": "调整以前，例会主持人是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-26T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "例会主持人",
+          "袁薇"
+        ],
+        [
+          "例会主持人",
+          "程知"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "袁薇"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-06-event-1",
+          "dev50-temporal-06-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-07",
+      "query_text": "调整以前，志愿者集合地点是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-05-30T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "志愿者集合地点",
+          "南门广场"
+        ],
+        [
+          "志愿者集合地点",
+          "西门大厅"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "南门广场"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-07-event-1",
+          "dev50-temporal-07-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-temporal-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-temporal-08",
+      "query_text": "调整以前，设计稿提交时间是什么？",
+      "scenario": "temporal",
+      "as_of": "2026-06-03T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "设计稿提交时间",
+          "周三中午"
+        ],
+        [
+          "设计稿提交时间",
+          "周五傍晚"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "周三中午"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-temporal-08-event-1",
+          "dev50-temporal-08-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-01",
+      "query_text": "按我最近的说法，通勤路线更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-07T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "通勤路线",
+          "梧桐街"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "梧桐街"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-01-event-2"
+        ],
+        "superseded_keywords": [
+          "滨河路"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-02",
+      "query_text": "按我最近的说法，听播客的方式更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-11T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "听播客的方式",
+          "睡前听"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "睡前听"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-02-event-2"
+        ],
+        "superseded_keywords": [
+          "边走边听"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-03",
+      "query_text": "按我最近的说法，做笔记的工具更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-15T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "做笔记的工具",
+          "平板"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "平板"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-03-event-2"
+        ],
+        "superseded_keywords": [
+          "纸质本"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-04",
+      "query_text": "按我最近的说法，周末运动项目更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-19T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "周末运动项目",
+          "羽毛球"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "羽毛球"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-04-event-2"
+        ],
+        "superseded_keywords": [
+          "游泳"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-05",
+      "query_text": "按我最近的说法，阅读新闻的渠道更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-23T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "阅读新闻的渠道",
+          "手机应用"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "手机应用"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-05-event-2"
+        ],
+        "superseded_keywords": [
+          "纸质报纸"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-06",
+      "query_text": "按我最近的说法，早餐饮品更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-06-27T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "早餐饮品",
+          "热牛奶"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "热牛奶"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-06-event-2"
+        ],
+        "superseded_keywords": [
+          "豆浆"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-07",
+      "query_text": "按我最近的说法，拍照设备更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-07-01T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "拍照设备",
+          "相机"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "相机"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-07-event-2"
+        ],
+        "superseded_keywords": [
+          "手机"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-conflict-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-conflict-08",
+      "query_text": "按我最近的说法，学习视频形式更偏向什么？",
+      "scenario": "conflict",
+      "as_of": "2026-07-05T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "学习视频形式",
+          "录播"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "录播"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-conflict-08-event-2"
+        ],
+        "superseded_keywords": [
+          "直播"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-01",
+      "query_text": "现在的读书会地点是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-09T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "读书会地点",
+          "新馆二层"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "新馆二层"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-01-event-2"
+        ],
+        "superseded_keywords": [
+          "旧馆大厅"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-02",
+      "query_text": "现在的资料提交邮箱是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-13T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "资料提交邮箱",
+          "newbox@example.test"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "newbox@example.test"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-02-event-2"
+        ],
+        "superseded_keywords": [
+          "oldbox@example.test"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-03",
+      "query_text": "现在的海报校对人是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-17T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "海报校对人",
+          "白羽"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "白羽"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-03-event-2"
+        ],
+        "superseded_keywords": [
+          "董岚"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-04",
+      "query_text": "现在的合唱排练教室是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-21T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "合唱排练教室",
+          "音乐楼303"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "音乐楼303"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-04-event-2"
+        ],
+        "superseded_keywords": [
+          "音乐楼101"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-05",
+      "query_text": "现在的项目展示日期是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-25T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "项目展示日期",
+          "6月15日"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "6月15日"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-05-event-2"
+        ],
+        "superseded_keywords": [
+          "6月8日"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-06",
+      "query_text": "现在的快递收件点是什么？",
+      "scenario": "update",
+      "as_of": "2026-07-29T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "快递收件点",
+          "东门驿站"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "东门驿站"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-06-event-2"
+        ],
+        "superseded_keywords": [
+          "南门驿站"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-07",
+      "query_text": "现在的小组联络人是什么？",
+      "scenario": "update",
+      "as_of": "2026-08-02T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "小组联络人",
+          "彭月"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "彭月"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-07-event-2"
+        ],
+        "superseded_keywords": [
+          "梁澈"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-update-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-update-08",
+      "query_text": "现在的器材借用窗口是什么？",
+      "scenario": "update",
+      "as_of": "2026-08-06T00:00:00+00:00",
+      "expected_memory_keywords": [
+        [
+          "器材借用窗口",
+          "三号窗口"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "三号窗口"
+      ],
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "dev50-update-08-event-2"
+        ],
+        "superseded_keywords": [
+          "一号窗口"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-01",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-01",
+      "query_text": "读书分享会的报名费是多少钱？",
+      "scenario": "abstention",
+      "as_of": "2026-08-09T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-02",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-02",
+      "query_text": "我的火车票订单号是什么？",
+      "scenario": "abstention",
+      "as_of": "2026-08-13T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-03",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-03",
+      "query_text": "毕业照文件的 SHA-256 是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-08-17T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-04",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-04",
+      "query_text": "明信片的快递单号是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-08-21T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-05",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-05",
+      "query_text": "摄影展的展厅编号是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-08-25T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-06",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-06",
+      "query_text": "这场话剧的座位号是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-08-29T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-07",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-07",
+      "query_text": "课程海报的印刷报价是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-09-02T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-08",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-08",
+      "query_text": "采购单的总金额是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-09-06T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-09",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-09",
+      "query_text": "这台电脑的序列号是什么？",
+      "scenario": "abstention",
+      "as_of": "2026-09-10T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "dev50-abstention-10",
+      "tenant_id": "eval_dev50",
+      "user_id": "dev50-abstention-10",
+      "query_text": "这本书的借阅条码号是多少？",
+      "scenario": "abstention",
+      "as_of": "2026-09-14T00:00:00+00:00",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    }
+  ],
+  "metadata": {
+    "formal": false,
+    "frozen": false,
+    "human_reviewed": false,
+    "total_events": 106,
+    "total_queries": 50,
+    "scenario_counts": {
+      "simple_recall": 8,
+      "multi_hop": 8,
+      "temporal": 8,
+      "conflict": 8,
+      "update": 8,
+      "abstention": 10
+    }
+  }
+}

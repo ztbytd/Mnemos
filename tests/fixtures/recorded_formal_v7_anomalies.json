@@ -1,0 +1,329 @@
+[
+  {
+    "query_id": "thesis-u01-temporal",
+    "query_text": "调整场地以前，读书会在哪里？",
+    "answer": " ",
+    "as_of": "2026-02-11T09:00:00+08:00",
+    "retrieval_intent": "history",
+    "citation_repair_diagnostic": {
+      "status": "coverage_reviewed",
+      "resolved": 0,
+      "claim_review": [],
+      "after_missing": 0,
+      "attempt_limit": 2,
+      "before_missing": 0,
+      "coverage_status": "uncertain",
+      "review_attempts": 1,
+      "correction_limit": 1,
+      "coverage_missing": [],
+      "provider_failures": [],
+      "under_cited_after": 0,
+      "rejected_responses": [],
+      "review_token_count": 6834,
+      "under_cited_before": 0,
+      "review_token_budget": 1044480,
+      "normalized_marker_count": 0,
+      "review_token_count_method": "utf8_estimate",
+      "review_time_budget_seconds": 180.0
+    },
+    "delivered_l0_sources": {
+      "7b756d67-cbb0-4b55-bff8-648d28d04937": [
+        "{\"role\": \"user\", \"text\": \"读书会原先一直在南馆二层。\"}"
+      ]
+    },
+    "memories": [
+      {
+        "id": 7149,
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u01",
+        "content": "读书会原先一直在南馆二层。",
+        "source_event_ids": [
+          "7b756d67-cbb0-4b55-bff8-648d28d04937"
+        ],
+        "valid_to": "2026-09-29 12:40:36.176355+00:00"
+      }
+    ],
+    "raw_events": [
+      {
+        "event_id": "7b756d67-cbb0-4b55-bff8-648d28d04937",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u01",
+        "created_at": "2026-02-03 01:30:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "读书会原先一直在南馆二层。"
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "thesis-u02-update",
+    "query_text": "海岸咖啡的图标目前是什么状态？",
+    "answer": "按你此前的记录，海岸咖啡的图标已选定为圆形那版；源文件也已交给前端。【M:7153】【M:7154】",
+    "as_of": "2026-02-27T09:00:00+08:00",
+    "retrieval_intent": "task",
+    "citation_repair_diagnostic": {
+      "status": "contract_invalid",
+      "resolved": 0,
+      "after_missing": 1,
+      "attempt_limit": 2,
+      "before_missing": 1,
+      "coverage_status": "uncertain",
+      "review_attempts": 2,
+      "correction_limit": 1,
+      "coverage_missing": [],
+      "provider_failures": [
+        {
+          "attempt": 1,
+          "error_type": "APIConnectionError"
+        }
+      ],
+      "under_cited_after": 0,
+      "rejected_responses": [
+        {
+          "attempt": 2,
+          "raw_response": "{\"assignments\":[{\"index\":0,\"kind\":\"direct_fact\",\"memory_ids\":[7153],\"source_quote\":\"老板已经选定圆形那版图标，我把源文件交给前端了。\"},{\"index\":1,\"kind\":\"direct_fact\",\"memory_ids\":[7154],\"source_quote\":\"老板已经选定圆形那版图标，我把源文件交给前端了。\"}],\"coverage\":{\"status\":\"complete\",\"missing_elements\":[]},\"claim_checks\":[{\"index\":0,\"verdict\":\"supported\",\"memory_ids\":[7153],\"source_quote\":\"按你此前的记录，海岸咖啡的图标已选定为圆形那版；\",\"evidence_quotes\":[{\"memory_id\":7153,\"event_id\":\"0631379d-eb21-41a3-92f5-1949f948bd9e\",\"quote\":\"老板已经选定圆形那版图标，我把源文件交给前端了。\"}]},{\"index\":1,\"verdict\":\"supported\",\"memory_ids\":[7154],\"source_quote\":\"源文件也已交给前端。\",\"evidence_quotes\":[{\"memory_id\":7154,\"event_id\":\"0631379d-eb21-41a3-92f5-1949f948bd9e\",\"quote\":\"老板已经选定圆形那版图标，我把源文件交给前端了。\"}]}]}",
+          "validation_errors": [
+            {
+              "path": "assignments[1].index",
+              "message": "Use a distinct integer index in this list's range"
+            },
+            {
+              "path": "assignments",
+              "message": "Cover exactly indices [0]; do not omit or add rows"
+            }
+          ]
+        }
+      ],
+      "review_token_count": 8382,
+      "under_cited_before": 0,
+      "review_token_budget": 1044480,
+      "normalized_marker_count": 0,
+      "review_token_count_method": "utf8_estimate",
+      "review_time_budget_seconds": 180.0
+    },
+    "delivered_l0_sources": {
+      "0631379d-eb21-41a3-92f5-1949f948bd9e": [
+        "{\"role\": \"user\", \"text\": \"老板已经选定圆形那版图标，我把源文件交给前端了。\"}",
+        "{\"role\": \"user\", \"text\": \"老板已经选定圆形那版图标，我把源文件交给前端了。\"}"
+      ],
+      "55c2ee6d-74a8-40cd-b534-4e8347edfbb2": [
+        "{\"role\": \"user\", \"text\": \"海岸咖啡的图标还在等老板选最终版。\"}",
+        "{\"role\": \"user\", \"text\": \"海岸咖啡的图标还在等老板选最终版。\"}"
+      ]
+    },
+    "memories": [
+      {
+        "id": 7153,
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u02",
+        "content": "海岸咖啡的图标最终选定为圆形那版。",
+        "source_event_ids": [
+          "0631379d-eb21-41a3-92f5-1949f948bd9e",
+          "55c2ee6d-74a8-40cd-b534-4e8347edfbb2"
+        ],
+        "valid_to": null
+      },
+      {
+        "id": 7154,
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u02",
+        "content": "我已将图标的源文件交给前端。",
+        "source_event_ids": [
+          "0631379d-eb21-41a3-92f5-1949f948bd9e",
+          "55c2ee6d-74a8-40cd-b534-4e8347edfbb2"
+        ],
+        "valid_to": null
+      }
+    ],
+    "raw_events": [
+      {
+        "event_id": "0631379d-eb21-41a3-92f5-1949f948bd9e",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u02",
+        "created_at": "2026-02-25 02:06:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "老板已经选定圆形那版图标，我把源文件交给前端了。"
+        }
+      },
+      {
+        "event_id": "55c2ee6d-74a8-40cd-b534-4e8347edfbb2",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u02",
+        "created_at": "2026-02-22 01:54:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "海岸咖啡的图标还在等老板选最终版。"
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "thesis-u03-update",
+    "query_text": "营养土现在到货了吗？",
+    "answer": "到货了。按你之前的记录，那袋营养土在 2026 年 3 月 13 日已经收到，并已分装到两个小桶。【M:7168】【L0:e39d9f6c-c832-4e32-8a92-3ae9a7119488】",
+    "as_of": "2026-03-15T09:00:00+08:00",
+    "retrieval_intent": "task",
+    "citation_repair_diagnostic": {
+      "status": "timeout",
+      "resolved": 0,
+      "after_missing": 1,
+      "attempt_limit": 2,
+      "before_missing": 1,
+      "coverage_status": "uncertain",
+      "review_attempts": 2,
+      "correction_limit": 1,
+      "coverage_missing": [],
+      "provider_failures": [
+        {
+          "attempt": 2,
+          "error_type": "TimeoutError"
+        }
+      ],
+      "under_cited_after": 0,
+      "rejected_responses": [
+        {
+          "attempt": 1,
+          "raw_response": "{\"assignments\":[{\"index\":0,\"kind\":\"direct_fact\",\"memory_ids\":[7168],\"source_quote\":\"营养土今天收到了，已经分装到两个小桶。\"},{\"index\":1,\"kind\":\"direct_fact\",\"memory_ids\":[7168],\"source_quote\":\"营养土今天收到了，已经分装到两个小桶。\"}],\"coverage\":{\"status\":\"complete\",\"missing_elements\":[]},\"claim_checks\":[{\"index\":0,\"verdict\":\"supported\",\"memory_ids\":[7168],\"source_quote\":\"到货了。\",\"evidence_quotes\":[{\"memory_id\":7168,\"event_id\":\"e39d9f6c-c832-4e32-8a92-3ae9a7119488\",\"quote\":\"营养土今天收到了，已经分装到两个小桶。\"}]},{\"index\":1,\"verdict\":\"supported\",\"memory_ids\":[7168],\"source_quote\":\"按你之前的记录，那袋营养土在 2026 年 3 月 13 日已经收到，并已分装到两个小桶。\",\"evidence_quotes\":[{\"memory_id\":7168,\"event_id\":\"e39d9f6c-c832-4e32-8a92-3ae9a7119488\",\"quote\":\"营养土今天收到了，已经分装到两个小桶。\"}]}]}",
+          "validation_errors": [
+            {
+              "path": "assignments[1].index",
+              "message": "Use a distinct integer index in this list's range"
+            },
+            {
+              "path": "assignments",
+              "message": "Cover exactly indices [0]; do not omit or add rows"
+            }
+          ]
+        }
+      ],
+      "review_token_count": 7629,
+      "under_cited_before": 0,
+      "review_token_budget": 1044480,
+      "correction_token_count": 9386,
+      "normalized_marker_count": 0,
+      "review_token_count_method": "utf8_estimate",
+      "review_time_budget_seconds": 180.0
+    },
+    "delivered_l0_sources": {
+      "7b566055-d154-4498-9d68-0a4f54ac3b45": [
+        "{\"role\": \"user\", \"text\": \"那袋营养土还没到，我先用旧土。\"}"
+      ],
+      "e39d9f6c-c832-4e32-8a92-3ae9a7119488": [
+        "{\"role\": \"user\", \"text\": \"营养土今天收到了，已经分装到两个小桶。\"}"
+      ]
+    },
+    "memories": [
+      {
+        "id": 7168,
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u03",
+        "content": "那袋营养土今天收到了。",
+        "source_event_ids": [
+          "e39d9f6c-c832-4e32-8a92-3ae9a7119488",
+          "7b566055-d154-4498-9d68-0a4f54ac3b45"
+        ],
+        "valid_to": null
+      }
+    ],
+    "raw_events": [
+      {
+        "event_id": "7b566055-d154-4498-9d68-0a4f54ac3b45",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u03",
+        "created_at": "2026-03-10 01:54:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "那袋营养土还没到，我先用旧土。"
+        }
+      },
+      {
+        "event_id": "e39d9f6c-c832-4e32-8a92-3ae9a7119488",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u03",
+        "created_at": "2026-03-13 02:06:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "营养土今天收到了，已经分装到两个小桶。"
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "thesis-u07-temporal",
+    "query_text": "改期前小组彩排安排在什么时候？",
+    "answer": "按你记录的改期前安排，小组彩排原先计划在周二晚上进行。【M:7190】",
+    "as_of": "2026-05-18T09:00:00+08:00",
+    "retrieval_intent": "history",
+    "citation_repair_diagnostic": {
+      "status": "coverage_reviewed",
+      "resolved": 0,
+      "claim_review": [
+        {
+          "claim": "按你记录的改期前安排，小组彩排原先计划在周二晚上进行。",
+          "index": 0,
+          "verdict": "partial",
+          "memory_ids": [
+            7190
+          ],
+          "source_quote": "按你记录的改期前安排，小组彩排原先计划在周二晚上进行。",
+          "evidence_quotes": [
+            {
+              "quote": "原先计划周二晚上做小组彩排。",
+              "event_id": "b2945e8e-3a55-4cf5-93e0-fc08a63ceefa",
+              "memory_id": 7190
+            }
+          ]
+        }
+      ],
+      "after_missing": 0,
+      "attempt_limit": 2,
+      "before_missing": 0,
+      "coverage_status": "incomplete",
+      "review_attempts": 1,
+      "correction_limit": 1,
+      "coverage_missing": [
+        "“改期前”这一时间关系未被原始记录明确支持"
+      ],
+      "provider_failures": [],
+      "under_cited_after": 0,
+      "rejected_responses": [],
+      "review_token_count": 7116,
+      "under_cited_before": 0,
+      "review_token_budget": 1044480,
+      "normalized_marker_count": 0,
+      "review_token_count_method": "utf8_estimate",
+      "review_time_budget_seconds": 180.0
+    },
+    "delivered_l0_sources": {
+      "b2945e8e-3a55-4cf5-93e0-fc08a63ceefa": [
+        "{\"role\": \"user\", \"text\": \"原先计划周二晚上做小组彩排。\"}"
+      ]
+    },
+    "memories": [
+      {
+        "id": 7190,
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u07",
+        "content": "我原先计划周二晚上做小组彩排。",
+        "source_event_ids": [
+          "b2945e8e-3a55-4cf5-93e0-fc08a63ceefa"
+        ],
+        "valid_to": "2026-09-29 13:02:03.810419+00:00"
+      }
+    ],
+    "raw_events": [
+      {
+        "event_id": "b2945e8e-3a55-4cf5-93e0-fc08a63ceefa",
+        "tenant_id": "eval_d9510a98d32b_thesis_dialogues",
+        "user_id": "thesis-u07",
+        "created_at": "2026-05-10 01:30:00+00:00",
+        "content": {
+          "role": "user",
+          "text": "原先计划周二晚上做小组彩排。"
+        }
+      }
+    ]
+  }
+]

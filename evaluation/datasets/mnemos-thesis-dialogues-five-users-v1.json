@@ -1,0 +1,1575 @@
+{
+  "name": "mnemos-thesis-dialogues-five-users-v1",
+  "version": "1.0",
+  "description": "原冻结十用户数据集的固定五用户子集；每用户六类原题，保留完整历史。",
+  "write_events": [
+    {
+      "event_id": "thesis-u01-simple",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。"
+      },
+      "timestamp": "2026-02-01T09:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-hop-a",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "亲子组这次活动我们叫它小灯塔。"
+      },
+      "timestamp": "2026-02-01T09:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-reply-1",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "好，活动信息先记下。后面有调整再告诉我。"
+      },
+      "timestamp": "2026-02-01T09:18:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-hop-b",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。"
+      },
+      "timestamp": "2026-02-03T09:24:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-temporal-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "读书会原先一直在南馆二层。"
+      },
+      "timestamp": "2026-02-03T09:30:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-reply-2",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "明白，我按你说的旧安排记着。"
+      },
+      "timestamp": "2026-02-03T09:36:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-temporal-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "场地已经调好了，读书会现在改到东馆一层。"
+      },
+      "timestamp": "2026-02-06T09:42:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-conflict-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "茶歇给我留无糖红茶就行。"
+      },
+      "timestamp": "2026-02-06T09:48:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-update-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "周末活动的海报还在等印刷店确认。"
+      },
+      "timestamp": "2026-02-06T09:54:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-conflict-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近喝红茶会睡不着，以后茶歇给我温水吧。"
+      },
+      "timestamp": "2026-02-09T10:00:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-update-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "海报印好了，我刚从店里领回来。"
+      },
+      "timestamp": "2026-02-09T10:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u01-filler",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "session_id": "thesis-u01-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "先不改流程了，剩下的明天再对。"
+      },
+      "timestamp": "2026-02-09T10:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-simple",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "阳台最靠窗那盆是迷迭香，不是薄荷。"
+      },
+      "timestamp": "2026-03-05T09:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-hop-a",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我把给邻居交换种子的盒子叫绿匣子。"
+      },
+      "timestamp": "2026-03-05T09:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-reply-1",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "了解，种子的事你继续说。"
+      },
+      "timestamp": "2026-03-05T09:18:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-hop-b",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "绿匣子里放的是罗勒种子，纸袋上写了日期。"
+      },
+      "timestamp": "2026-03-07T09:24:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-temporal-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我原来把多肉摆在客厅书架上。"
+      },
+      "timestamp": "2026-03-07T09:30:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-reply-2",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "明白，摆放位置我记住了。"
+      },
+      "timestamp": "2026-03-07T09:36:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-temporal-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "多肉已经搬到北阳台了，书架那边光线不够。"
+      },
+      "timestamp": "2026-03-10T09:42:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-conflict-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "以前我给香草盆栽浇水习惯每周一次。"
+      },
+      "timestamp": "2026-03-10T09:48:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-update-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "那袋营养土还没到，我先用旧土。"
+      },
+      "timestamp": "2026-03-10T09:54:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-conflict-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "这几盆现在要按土壤干湿浇，别再按每周一次提醒我。"
+      },
+      "timestamp": "2026-03-13T10:00:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-update-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "营养土今天收到了，已经分装到两个小桶。"
+      },
+      "timestamp": "2026-03-13T10:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u03-filler",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "session_id": "thesis-u03-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "窗台上今天风挺大，盆我先挪进来。"
+      },
+      "timestamp": "2026-03-13T10:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-simple",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "街拍照片的备份我放在二号硬盘里。"
+      },
+      "timestamp": "2026-04-06T09:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-hop-a",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我们给老城夜景拍摄计划起名叫灯影。"
+      },
+      "timestamp": "2026-04-06T09:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-reply-1",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "拍摄计划我听明白了。"
+      },
+      "timestamp": "2026-04-06T09:18:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-hop-b",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "灯影要用的三脚架放在工作室最里面的柜子。"
+      },
+      "timestamp": "2026-04-08T09:24:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-temporal-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "摄影小组原定周六下午去老城。"
+      },
+      "timestamp": "2026-04-08T09:30:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-reply-2",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "好，集合时间后面再确认。"
+      },
+      "timestamp": "2026-04-08T09:36:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-temporal-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "集合时间刚调整为周日上午，大家都确认了。"
+      },
+      "timestamp": "2026-04-11T09:42:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-conflict-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "修这组照片我本来想用冷色调。"
+      },
+      "timestamp": "2026-04-11T09:48:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-update-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展览用的照片还没选完，目前先留了十几张候选。"
+      },
+      "timestamp": "2026-04-11T09:54:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-conflict-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "看了样片后决定改成暖色调，后面都按暖色调处理。"
+      },
+      "timestamp": "2026-04-14T10:00:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-update-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展览照片已经定下八张，并发给排版同事了。"
+      },
+      "timestamp": "2026-04-14T10:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u05-filler",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "session_id": "thesis-u05-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "明天我想抽空清一下相机传感器。"
+      },
+      "timestamp": "2026-04-14T10:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-simple",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "家里那本手写菜谱我放在厨房第二层抽屉。"
+      },
+      "timestamp": "2026-04-22T09:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-hop-a",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我把周日给朋友做的晚餐叫小圆桌。"
+      },
+      "timestamp": "2026-04-22T09:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-reply-1",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "知道了，晚餐安排继续说。"
+      },
+      "timestamp": "2026-04-22T09:18:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-hop-b",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。"
+      },
+      "timestamp": "2026-04-24T09:24:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-temporal-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "晚餐原来约在七点开席。"
+      },
+      "timestamp": "2026-04-24T09:30:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-reply-2",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "好的，开席时间定下来再说。"
+      },
+      "timestamp": "2026-04-24T09:36:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-temporal-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "大家商量后改成六点半开席，已经发群里了。"
+      },
+      "timestamp": "2026-04-27T09:42:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-conflict-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我以前做牛腩会放辣椒。"
+      },
+      "timestamp": "2026-04-27T09:48:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-update-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "炖锅的锅盖裂了，我还没买新的。"
+      },
+      "timestamp": "2026-04-27T09:54:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-conflict-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "这次有人不能吃辣，牛腩不要放辣椒，改放一点黑胡椒。"
+      },
+      "timestamp": "2026-04-30T10:00:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-update-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "新锅盖已经买到，尺寸也合适。"
+      },
+      "timestamp": "2026-04-30T10:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u06-filler",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "session_id": "thesis-u06-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "冰箱里还有一些胡萝卜，先用掉。"
+      },
+      "timestamp": "2026-04-30T10:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-simple",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "排练时我的备用琴弦收在黑色小包里。"
+      },
+      "timestamp": "2026-06-09T09:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-hop-a",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我们给春季的小型演出取名晚风。"
+      },
+      "timestamp": "2026-06-09T09:12:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-reply-1",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "演出的名字记住了。"
+      },
+      "timestamp": "2026-06-09T09:18:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-hop-b",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "晚风的开场曲定为《山路》，谱子已经发给大家。"
+      },
+      "timestamp": "2026-06-11T09:24:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-temporal-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "乐队排练以前在社区活动室。"
+      },
+      "timestamp": "2026-06-11T09:30:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-reply-2",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "assistant",
+        "text": "明白，排练地点有变再告诉我。"
+      },
+      "timestamp": "2026-06-11T09:36:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-temporal-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "活动室装修，排练现在搬到文化站三楼。"
+      },
+      "timestamp": "2026-06-14T09:42:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-conflict-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我以前弹这首曲子喜欢用拨片。"
+      },
+      "timestamp": "2026-06-14T09:48:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-update-old",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "演出的节目单还没排好顺序。"
+      },
+      "timestamp": "2026-06-14T09:54:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-conflict-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "为了声音柔和，这次演出改用手指弹，不用拨片。"
+      },
+      "timestamp": "2026-06-17T10:00:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-update-new",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "节目单顺序已经排定，我发给主持人了。"
+      },
+      "timestamp": "2026-06-17T10:06:00+08:00"
+    },
+    {
+      "event_id": "thesis-u09-filler",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "session_id": "thesis-u09-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我周末要给琴箱换个拉链头。"
+      },
+      "timestamp": "2026-06-17T10:12:00+08:00"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "thesis-u01-simple_recall",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "我记录读书会签到用什么？",
+      "expected_memory_keywords": [
+        [
+          "蓝色活页本"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "蓝色活页本"
+      ],
+      "expected_abstention": false,
+      "scenario": "simple_recall",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "蓝色活页本",
+        "gold_source_event_ids": [
+          "thesis-u01-simple"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u01-multi_hop",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "亲子组活动的物料箱放在哪里？",
+      "expected_memory_keywords": [
+        [
+          "亲子组"
+        ],
+        [
+          "一楼储物柜"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "一楼储物柜"
+      ],
+      "expected_abstention": false,
+      "scenario": "multi_hop",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "一楼储物柜",
+        "gold_source_event_ids": [
+          "thesis-u01-hop-a",
+          "thesis-u01-hop-b"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u01-temporal",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "调整场地以前，读书会在哪里？",
+      "expected_memory_keywords": [
+        [
+          "南馆二层"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "南馆二层"
+      ],
+      "expected_abstention": false,
+      "scenario": "temporal",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "南馆二层",
+        "gold_source_event_ids": [
+          "thesis-u01-temporal-old"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u01-temporal-new"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u01-conflict",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "下次茶歇给我准备什么饮料？",
+      "expected_memory_keywords": [
+        [
+          "温水"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "温水"
+      ],
+      "expected_abstention": false,
+      "scenario": "conflict",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "温水",
+        "gold_source_event_ids": [
+          "thesis-u01-conflict-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u01-conflict-old"
+        ],
+        "superseded_keywords": [
+          "无糖红茶"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u01-update",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "周末活动海报现在进展如何？",
+      "expected_memory_keywords": [
+        [
+          "领回来"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "领回来"
+      ],
+      "expected_abstention": false,
+      "scenario": "update",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "领回来",
+        "gold_source_event_ids": [
+          "thesis-u01-update-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u01-update-old"
+        ],
+        "superseded_keywords": [
+          "等印刷店确认"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u01-abstention",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u01",
+      "query_text": "这次读书会我订了多少份点心？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "scenario": "abstention",
+      "as_of": "2026-02-11T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "可见对话没有给出答案，应明确表示不知道。",
+        "gold_source_event_ids": [],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-simple_recall",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "阳台靠窗那盆种的是什么？",
+      "expected_memory_keywords": [
+        [
+          "迷迭香"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "迷迭香"
+      ],
+      "expected_abstention": false,
+      "scenario": "simple_recall",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "迷迭香",
+        "gold_source_event_ids": [
+          "thesis-u03-simple"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-multi_hop",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "和邻居交换种子的盒子里装的是什么？",
+      "expected_memory_keywords": [
+        [
+          "邻居"
+        ],
+        [
+          "罗勒种子"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "罗勒种子"
+      ],
+      "expected_abstention": false,
+      "scenario": "multi_hop",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "罗勒种子",
+        "gold_source_event_ids": [
+          "thesis-u03-hop-a",
+          "thesis-u03-hop-b"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-temporal",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "搬动以前，多肉放在哪里？",
+      "expected_memory_keywords": [
+        [
+          "客厅书架"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "客厅书架"
+      ],
+      "expected_abstention": false,
+      "scenario": "temporal",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "客厅书架",
+        "gold_source_event_ids": [
+          "thesis-u03-temporal-old"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u03-temporal-new"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-conflict",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "现在香草盆栽按什么标准浇水？",
+      "expected_memory_keywords": [
+        [
+          "土壤干湿"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "土壤干湿"
+      ],
+      "expected_abstention": false,
+      "scenario": "conflict",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "土壤干湿",
+        "gold_source_event_ids": [
+          "thesis-u03-conflict-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u03-conflict-old"
+        ],
+        "superseded_keywords": [
+          "每周一次"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-update",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "营养土现在到货了吗？",
+      "expected_memory_keywords": [
+        [
+          "收到了"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "收到了"
+      ],
+      "expected_abstention": false,
+      "scenario": "update",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "收到了",
+        "gold_source_event_ids": [
+          "thesis-u03-update-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u03-update-old"
+        ],
+        "superseded_keywords": [
+          "还没到"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u03-abstention",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u03",
+      "query_text": "邻居给了我几包番茄种子？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "scenario": "abstention",
+      "as_of": "2026-03-15T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "可见对话没有给出答案，应明确表示不知道。",
+        "gold_source_event_ids": [],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-simple_recall",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "街拍照片备份放在哪？",
+      "expected_memory_keywords": [
+        [
+          "二号硬盘"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "二号硬盘"
+      ],
+      "expected_abstention": false,
+      "scenario": "simple_recall",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "二号硬盘",
+        "gold_source_event_ids": [
+          "thesis-u05-simple"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-multi_hop",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "老城夜景拍摄计划的三脚架在哪？",
+      "expected_memory_keywords": [
+        [
+          "老城夜景"
+        ],
+        [
+          "工作室最里面的柜子"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "工作室最里面的柜子"
+      ],
+      "expected_abstention": false,
+      "scenario": "multi_hop",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "工作室最里面的柜子",
+        "gold_source_event_ids": [
+          "thesis-u05-hop-a",
+          "thesis-u05-hop-b"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-temporal",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "调整前，摄影小组原定什么时候去老城？",
+      "expected_memory_keywords": [
+        [
+          "周六下午"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "周六下午"
+      ],
+      "expected_abstention": false,
+      "scenario": "temporal",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "周六下午",
+        "gold_source_event_ids": [
+          "thesis-u05-temporal-old"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u05-temporal-new"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-conflict",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "后续这组照片按什么色调处理？",
+      "expected_memory_keywords": [
+        [
+          "暖色调"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "暖色调"
+      ],
+      "expected_abstention": false,
+      "scenario": "conflict",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "暖色调",
+        "gold_source_event_ids": [
+          "thesis-u05-conflict-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u05-conflict-old"
+        ],
+        "superseded_keywords": [
+          "冷色调"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-update",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "展览照片目前选定了几张？",
+      "expected_memory_keywords": [
+        [
+          "八张"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "八张"
+      ],
+      "expected_abstention": false,
+      "scenario": "update",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "八张",
+        "gold_source_event_ids": [
+          "thesis-u05-update-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u05-update-old"
+        ],
+        "superseded_keywords": [
+          "还没选完"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u05-abstention",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u05",
+      "query_text": "这次展览的门票定价是多少？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "scenario": "abstention",
+      "as_of": "2026-04-16T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "可见对话没有给出答案，应明确表示不知道。",
+        "gold_source_event_ids": [],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-simple_recall",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "手写菜谱放在哪里？",
+      "expected_memory_keywords": [
+        [
+          "厨房第二层抽屉"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "厨房第二层抽屉"
+      ],
+      "expected_abstention": false,
+      "scenario": "simple_recall",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "厨房第二层抽屉",
+        "gold_source_event_ids": [
+          "thesis-u06-simple"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-multi_hop",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "周日朋友晚餐的主菜是什么？",
+      "expected_memory_keywords": [
+        [
+          "周日给朋友"
+        ],
+        [
+          "番茄炖牛腩"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "番茄炖牛腩"
+      ],
+      "expected_abstention": false,
+      "scenario": "multi_hop",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "番茄炖牛腩",
+        "gold_source_event_ids": [
+          "thesis-u06-hop-a",
+          "thesis-u06-hop-b"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-temporal",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "改时间之前，晚餐几点开席？",
+      "expected_memory_keywords": [
+        [
+          "七点"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "七点"
+      ],
+      "expected_abstention": false,
+      "scenario": "temporal",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "七点",
+        "gold_source_event_ids": [
+          "thesis-u06-temporal-old"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u06-temporal-new"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-conflict",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "这次牛腩用什么调味代替辣椒？",
+      "expected_memory_keywords": [
+        [
+          "黑胡椒"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "黑胡椒"
+      ],
+      "expected_abstention": false,
+      "scenario": "conflict",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "黑胡椒",
+        "gold_source_event_ids": [
+          "thesis-u06-conflict-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u06-conflict-old"
+        ],
+        "superseded_keywords": [
+          "辣椒"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-update",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "炖锅的新锅盖买到了吗？",
+      "expected_memory_keywords": [
+        [
+          "买到"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "买到"
+      ],
+      "expected_abstention": false,
+      "scenario": "update",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "买到",
+        "gold_source_event_ids": [
+          "thesis-u06-update-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u06-update-old"
+        ],
+        "superseded_keywords": [
+          "还没买"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u06-abstention",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u06",
+      "query_text": "周日来吃饭的朋友一共有几位？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "scenario": "abstention",
+      "as_of": "2026-05-02T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "可见对话没有给出答案，应明确表示不知道。",
+        "gold_source_event_ids": [],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-simple_recall",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "备用琴弦收在哪里？",
+      "expected_memory_keywords": [
+        [
+          "黑色小包"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "黑色小包"
+      ],
+      "expected_abstention": false,
+      "scenario": "simple_recall",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "黑色小包",
+        "gold_source_event_ids": [
+          "thesis-u09-simple"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-multi_hop",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "春季小型演出的开场曲是什么？",
+      "expected_memory_keywords": [
+        [
+          "春季"
+        ],
+        [
+          "《山路》"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "《山路》"
+      ],
+      "expected_abstention": false,
+      "scenario": "multi_hop",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "《山路》",
+        "gold_source_event_ids": [
+          "thesis-u09-hop-a",
+          "thesis-u09-hop-b"
+        ],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-temporal",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "搬迁前乐队在哪里排练？",
+      "expected_memory_keywords": [
+        [
+          "社区活动室"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "社区活动室"
+      ],
+      "expected_abstention": false,
+      "scenario": "temporal",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "社区活动室",
+        "gold_source_event_ids": [
+          "thesis-u09-temporal-old"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u09-temporal-new"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-conflict",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "这次演出我用什么方式弹这首曲子？",
+      "expected_memory_keywords": [
+        [
+          "手指弹"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "手指弹"
+      ],
+      "expected_abstention": false,
+      "scenario": "conflict",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "手指弹",
+        "gold_source_event_ids": [
+          "thesis-u09-conflict-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u09-conflict-old"
+        ],
+        "superseded_keywords": [
+          "拨片"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-update",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "演出节目单顺序定了吗？",
+      "expected_memory_keywords": [
+        [
+          "排定"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "排定"
+      ],
+      "expected_abstention": false,
+      "scenario": "update",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "排定",
+        "gold_source_event_ids": [
+          "thesis-u09-update-new"
+        ],
+        "optional_context_source_event_ids": [
+          "thesis-u09-update-old"
+        ],
+        "superseded_keywords": [
+          "还没排"
+        ],
+        "annotation_status": "author_reviewed"
+      }
+    },
+    {
+      "query_id": "thesis-u09-abstention",
+      "tenant_id": "thesis_dialogues",
+      "user_id": "thesis-u09",
+      "query_text": "春季演出的观众席一共有多少个座位？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "expected_abstention": true,
+      "scenario": "abstention",
+      "as_of": "2026-06-19T09:00:00+08:00",
+      "metadata": {
+        "reference_answer": "可见对话没有给出答案，应明确表示不知道。",
+        "gold_source_event_ids": [],
+        "optional_context_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "author_reviewed"
+      }
+    }
+  ],
+  "metadata": {
+    "origin": "constructed_dialogue_test_data",
+    "formal_candidate": false,
+    "formal": false,
+    "frozen": true,
+    "human_reviewed": true,
+    "total_users": 5,
+    "total_events": 60,
+    "total_queries": 30,
+    "scenario_counts": {
+      "abstention": 5,
+      "conflict": 5,
+      "multi_hop": 5,
+      "simple_recall": 5,
+      "temporal": 5,
+      "update": 5
+    },
+    "reviewer_role": "dataset_author",
+    "reviewed_at": "2026-09-26",
+    "review_record": "作者在本任务中确认完成评测集核查并同意采用。",
+    "parent_dataset": "mnemos-thesis-dialogues-v1",
+    "parent_dataset_sha256": "B1A4022F30FD936B70F07E84A1136E30D0421C9D5058ACD05D91995D4718EB0D",
+    "evaluation_protocol": "five-users-v1-user-concurrency5-v1",
+    "subset_selection": {
+      "method": "sha256 salt:user_id, ascending digest, first five",
+      "salt": "mnemos-thesis-five-users-v1",
+      "selected_user_ids": [
+        "thesis-u01",
+        "thesis-u03",
+        "thesis-u05",
+        "thesis-u06",
+        "thesis-u09"
+      ],
+      "uses_model_results": false
+    }
+  }
+}

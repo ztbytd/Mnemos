@@ -1,0 +1,1062 @@
+{
+  "scope": "Read-only replay of actual failed outputs; no new model requests",
+  "cases": [
+    {
+      "mode": "full",
+      "query_id": "thesis-u06-update",
+      "question": "炖锅的新锅盖买到了吗？",
+      "source_raw_sha256": "431eb5b8b995a4346ffdde7327ea9f7d9d7ddb83d3c85f196e104e0c5fe5eee1",
+      "source_handles": {
+        "E1": {
+          "quote": "新锅盖已经买到，尺寸也合适。",
+          "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+          "memory_id": 8207
+        },
+        "E2": {
+          "quote": "炖锅的锅盖裂了，我还没买新的。",
+          "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+          "memory_id": 8207
+        },
+        "E3": {
+          "quote": "新锅盖已经买到，尺寸也合适。",
+          "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+          "memory_id": 8208
+        },
+        "E4": {
+          "quote": "炖锅的锅盖裂了，我还没买新的。",
+          "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+          "memory_id": 8208
+        },
+        "E5": {
+          "quote": "炖锅的锅盖裂了，我还没买新的。",
+          "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+          "memory_id": 8184
+        },
+        "E6": {
+          "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+          "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+          "memory_id": 8154
+        },
+        "E7": {
+          "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+          "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+          "memory_id": 8154
+        },
+        "E8": {
+          "quote": "家里那本手写菜谱我放在厨房第二层抽屉。",
+          "event_id": "675a7f14-009a-4b86-bc70-cfc2a77f3e60",
+          "memory_id": 8140
+        },
+        "E9": {
+          "quote": "这次有人不能吃辣，牛腩不要放辣椒，改放一点黑胡椒。",
+          "event_id": "e205c9a5-9cf0-4640-813c-efd5d872b97c",
+          "memory_id": 8199
+        },
+        "E10": {
+          "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+          "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+          "memory_id": 8199
+        },
+        "E11": {
+          "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+          "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+          "memory_id": 8199
+        },
+        "E12": {
+          "quote": "我以前做牛腩会放辣椒。",
+          "event_id": "8c975c81-f18b-4dac-927e-07470585770f",
+          "memory_id": 8179
+        }
+      },
+      "memory_records": [
+        {
+          "id": 8140,
+          "content": "我把家里那本手写菜谱放在厨房第二层抽屉。",
+          "source_event_ids": [
+            "675a7f14-009a-4b86-bc70-cfc2a77f3e60"
+          ],
+          "structured_data": {
+            "value": "厨房第二层抽屉",
+            "object": "家里那本手写菜谱",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "放置物品",
+            "cardinality": "multi",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "家里那本手写菜谱我放在厨房第二层抽屉。",
+                    "event_id": "675a7f14-009a-4b86-bc70-cfc2a77f3e60",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "原文明确说“我放在厨房第二层抽屉”，支持已发生的放置动作；未说明具体时间。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "04c58267e132281293f33606308eb7bb239fa01b44ff318cc4d7b134d9a6bade",
+              "source_event_id": "675a7f14-009a-4b86-bc70-cfc2a77f3e60",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8154,
+          "content": "周日给朋友做的晚餐“小圆桌”计划以番茄炖牛腩为主菜。",
+          "source_event_ids": [
+            "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+            "1820c60d-35ac-4d6e-a2da-217bd8ef63a2"
+          ],
+          "structured_data": {
+            "value": "番茄炖牛腩",
+            "subject": "周日给朋友做的晚餐“小圆桌”",
+            "polarity": "positive",
+            "attribute": "主菜计划",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+                    "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                    "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+                    "memory_id": 8148
+                  }
+                ],
+                "identity": "context",
+                "explanation": "新消息说“小圆桌的主菜准备做番茄炖牛腩”；8148的原文将“小圆桌”确定为周日给朋友做的晚餐。主菜仍是计划，未给出可确定的制作时间。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "e1d1d0c411083ae6b6d62e09d053286838165336a39e5481bf9e259e2f09fe6b",
+              "source_event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+              "context_memory_ids": [
+                8148
+              ]
+            }
+          }
+        },
+        {
+          "id": 8179,
+          "content": "我以前做牛腩会放辣椒。",
+          "source_event_ids": [
+            "8c975c81-f18b-4dac-927e-07470585770f"
+          ],
+          "structured_data": {
+            "value": "辣椒",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "做牛腩时放的食材",
+            "cardinality": "multi",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "我以前做牛腩会放辣椒。",
+                    "event_id": "8c975c81-f18b-4dac-927e-07470585770f",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "当前原文“我以前做牛腩会放辣椒”直接说明过去做牛腩时的做法；它不是明确的喜好，也未指明是“小圆桌”的主菜。没有具体日期或固定周期。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "199fdd534f1e4ce6dcb6516c729871724f9400bf2e8d66c4795ecee9c8254a11",
+              "source_event_id": "8c975c81-f18b-4dac-927e-07470585770f",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8184,
+          "content": "炖锅的锅盖裂了。",
+          "source_event_ids": [
+            "3dedac5b-a67f-44d2-9038-76cbdf73a5e3"
+          ],
+          "structured_data": {
+            "value": "裂了",
+            "subject": "炖锅的锅盖",
+            "polarity": "positive",
+            "attribute": "完好状态",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "炖锅的锅盖裂了，我还没买新的。",
+                    "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "本次原文直接说“炖锅的锅盖裂了”；旧记录均未涉及该锅盖。裂损是当前仍相关的状态，原文未给出裂损日期。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "a94459b099bf75863fb6c33ebac4499d031f0beaf4d42d5745323a6ccd81f92c",
+              "source_event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8199,
+          "content": "周日给朋友做的晚餐“小圆桌”的牛腩计划改放一点黑胡椒。",
+          "source_event_ids": [
+            "e205c9a5-9cf0-4640-813c-efd5d872b97c",
+            "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+            "1820c60d-35ac-4d6e-a2da-217bd8ef63a2"
+          ],
+          "structured_data": {
+            "value": "一点黑胡椒",
+            "subject": "周日给朋友做的晚餐“小圆桌”",
+            "polarity": "positive",
+            "attribute": "牛腩计划添加的食材",
+            "cardinality": "multi",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "这次有人不能吃辣，牛腩不要放辣椒，改放一点黑胡椒。",
+                    "event_id": "e205c9a5-9cf0-4640-813c-efd5d872b97c",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+                    "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+                    "memory_id": 8154
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                    "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+                    "memory_id": 8148
+                  }
+                ],
+                "identity": "context",
+                "explanation": "原文说“改放一点黑胡椒”，是这次牛腩的做法指示，不证明已经放入；8154和8148各自的原文提供牛腩与晚餐名称、晚餐名称与周日安排的关联。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "cb7023d081eccdaa8839e46cde3243abaf6acb69d56888fe8de767ba8ad4c329",
+              "source_event_id": "e205c9a5-9cf0-4640-813c-efd5d872b97c",
+              "context_memory_ids": [
+                8154,
+                8148
+              ]
+            }
+          }
+        },
+        {
+          "id": 8207,
+          "content": "我已经买到新的炖锅锅盖。",
+          "source_event_ids": [
+            "38226b95-b960-4795-b02e-30413e7dbd42",
+            "3dedac5b-a67f-44d2-9038-76cbdf73a5e3"
+          ],
+          "structured_data": {
+            "value": "已购买",
+            "object": "新的炖锅锅盖",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "购买替换锅盖状态",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "新锅盖已经买到，尺寸也合适。",
+                    "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "炖锅的锅盖裂了，我还没买新的。",
+                    "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+                    "memory_id": 8185
+                  },
+                  {
+                    "role": "replacement",
+                    "quote": "炖锅的锅盖裂了，我还没买新的。",
+                    "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+                    "memory_id": 8185
+                  }
+                ],
+                "identity": "context",
+                "explanation": "新消息明确说新锅盖已经买到；历史记忆明确将待购买物品限定为炖锅锅盖，因此该事实替换8185。",
+                "time_supported": true,
+                "replacement_supported": true
+              },
+              "payload_digest": "72c63de21341ea84be1bc8b072b183e43021daf4a1ef9e224bfc283219e3609d",
+              "source_event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+              "context_memory_ids": [
+                8185
+              ]
+            }
+          }
+        },
+        {
+          "id": 8208,
+          "content": "新的炖锅锅盖尺寸合适。",
+          "source_event_ids": [
+            "38226b95-b960-4795-b02e-30413e7dbd42",
+            "3dedac5b-a67f-44d2-9038-76cbdf73a5e3"
+          ],
+          "structured_data": {
+            "value": "尺寸合适",
+            "subject": "新的炖锅锅盖",
+            "polarity": "positive",
+            "attribute": "尺寸适配状态",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "新锅盖已经买到，尺寸也合适。",
+                    "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "炖锅的锅盖裂了，我还没买新的。",
+                    "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+                    "memory_id": 8185
+                  }
+                ],
+                "identity": "context",
+                "explanation": "新消息明确说明锅盖尺寸合适；“炖锅锅盖”的对象身份由8185的历史原文提供。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "b52011e91bb9a185b3d82f0558358694619755bdb3af7d7e4cadfc119e13283e",
+              "source_event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+              "context_memory_ids": [
+                8185
+              ]
+            }
+          }
+        }
+      ],
+      "sources": {
+        "8199": [
+          {
+            "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+            "content": {
+              "role": "user",
+              "text": "我把周日给朋友做的晚餐叫小圆桌。"
+            }
+          },
+          {
+            "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+            "content": {
+              "role": "user",
+              "text": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。"
+            }
+          },
+          {
+            "event_id": "e205c9a5-9cf0-4640-813c-efd5d872b97c",
+            "content": {
+              "role": "user",
+              "text": "这次有人不能吃辣，牛腩不要放辣椒，改放一点黑胡椒。"
+            }
+          }
+        ],
+        "8140": [
+          {
+            "event_id": "675a7f14-009a-4b86-bc70-cfc2a77f3e60",
+            "content": {
+              "role": "user",
+              "text": "家里那本手写菜谱我放在厨房第二层抽屉。"
+            }
+          }
+        ],
+        "8207": [
+          {
+            "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+            "content": {
+              "role": "user",
+              "text": "炖锅的锅盖裂了，我还没买新的。"
+            }
+          },
+          {
+            "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+            "content": {
+              "role": "user",
+              "text": "新锅盖已经买到，尺寸也合适。"
+            }
+          }
+        ],
+        "8208": [
+          {
+            "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+            "content": {
+              "role": "user",
+              "text": "炖锅的锅盖裂了，我还没买新的。"
+            }
+          },
+          {
+            "event_id": "38226b95-b960-4795-b02e-30413e7dbd42",
+            "content": {
+              "role": "user",
+              "text": "新锅盖已经买到，尺寸也合适。"
+            }
+          }
+        ],
+        "8179": [
+          {
+            "event_id": "8c975c81-f18b-4dac-927e-07470585770f",
+            "content": {
+              "role": "user",
+              "text": "我以前做牛腩会放辣椒。"
+            }
+          }
+        ],
+        "8184": [
+          {
+            "event_id": "3dedac5b-a67f-44d2-9038-76cbdf73a5e3",
+            "content": {
+              "role": "user",
+              "text": "炖锅的锅盖裂了，我还没买新的。"
+            }
+          }
+        ],
+        "8154": [
+          {
+            "event_id": "1820c60d-35ac-4d6e-a2da-217bd8ef63a2",
+            "content": {
+              "role": "user",
+              "text": "我把周日给朋友做的晚餐叫小圆桌。"
+            }
+          },
+          {
+            "event_id": "ded45628-d25d-479e-ba6d-8b0dcaacb48f",
+            "content": {
+              "role": "user",
+              "text": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。"
+            }
+          }
+        ]
+      },
+      "recorded_responses": [
+        "{\"decisions\":[{\"memory_id\":8207,\"role\":\"answer\",\"needs\":[\"当前炖锅的新锅盖是否已经买到\"],\"identity\":\"context\",\"bridge_ids\":[],\"source_refs\":[\"E1\",\"E2\"],\"identity_reviewed\":true,\"identity_explanation\":\"E1确认新锅盖已经买到；结合较早的E2可将“新锅盖”识别为炖锅的替换锅盖，且新记录已更新旧的未购买状态。\"}],\"answer_plan\":{\"basis\":\"recorded\",\"live_request_quote\":null,\"form\":\"compose\",\"source_refs\":[\"E1\",\"E2\"],\"risks\":[\"identity\",\"conflict\"]}}",
+        "{\"decisions\":[{\"memory_id\":8207,\"role\":\"answer\",\"needs\":[\"当前炖锅的新锅盖是否已经买到\"],\"identity\":\"context\",\"bridge_ids\":[],\"source_refs\":[\"E1\",\"E2\"],\"identity_reviewed\":true,\"identity_explanation\":\"E2原文说明“炖锅的锅盖裂了，我还没买新的”，建立了炖锅需要替换锅盖的历史关系；较晚的E1原文说明“新锅盖已经买到，尺寸也合适”，其中“新锅盖”可由该延续关系识别为炖锅的替换锅盖。E1同时更新了E2中的“还没买新的”状态。\"}],\"answer_plan\":{\"basis\":\"recorded\",\"live_request_quote\":null,\"form\":\"compose\",\"source_refs\":[\"E1\",\"E2\"],\"risks\":[\"identity\",\"conflict\"]}}"
+      ]
+    },
+    {
+      "mode": "no_temporal",
+      "query_id": "thesis-u01-update",
+      "question": "周末活动海报现在进展如何？",
+      "source_raw_sha256": "1f2c594195ab858c6d5aadd55bb64dab9cb094214746aff8971a363c207556f8",
+      "source_handles": {
+        "E1": {
+          "quote": "海报印好了，我刚从店里领回来。",
+          "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+          "memory_id": 8410
+        },
+        "E2": {
+          "quote": "周末活动的海报还在等印刷店确认。",
+          "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+          "memory_id": 8410
+        },
+        "E3": {
+          "quote": "海报印好了，我刚从店里领回来。",
+          "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+          "memory_id": 8411
+        },
+        "E4": {
+          "quote": "周末活动的海报还在等印刷店确认。",
+          "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+          "memory_id": 8411
+        },
+        "E5": {
+          "quote": "亲子组这次活动我们叫它小灯塔。",
+          "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+          "memory_id": 8371
+        },
+        "E6": {
+          "quote": "场地已经调好了，读书会现在改到东馆一层。",
+          "event_id": "4c093523-d7cd-4412-b411-640f6f443203",
+          "memory_id": 8394
+        },
+        "E7": {
+          "quote": "读书会原先一直在南馆二层。",
+          "event_id": "7ef7cd3e-464e-42d6-88fc-8902ff00c093",
+          "memory_id": 8394
+        },
+        "E8": {
+          "quote": "先不改流程了，剩下的明天再对。",
+          "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+          "memory_id": 8415
+        },
+        "E9": {
+          "quote": "先不改流程了，剩下的明天再对。",
+          "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+          "memory_id": 8414
+        },
+        "E10": {
+          "quote": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。",
+          "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+          "memory_id": 8363
+        },
+        "E11": {
+          "quote": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。",
+          "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+          "memory_id": 8364
+        },
+        "E12": {
+          "quote": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。",
+          "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+          "memory_id": 8381
+        },
+        "E13": {
+          "quote": "亲子组这次活动我们叫它小灯塔。",
+          "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+          "memory_id": 8381
+        },
+        "E14": {
+          "quote": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。",
+          "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+          "memory_id": 8382
+        }
+      },
+      "memory_records": [
+        {
+          "id": 8363,
+          "content": "我仍用那本蓝色活页本记录读书会签到。",
+          "source_event_ids": [
+            "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32"
+          ],
+          "structured_data": {
+            "value": "蓝色活页本",
+            "object": "读书会签到",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "读书会签到记录方式",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。",
+                    "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "原文明确说明用户目前仍使用蓝色活页本记录读书会签到。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "864472eb5e5de365ee37bb034a9efae3d7b981d760511d0516ad285f94b0a9fc",
+              "source_event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8364,
+          "content": "读书会签到的手机表格总有人重复填写。",
+          "source_event_ids": [
+            "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32"
+          ],
+          "structured_data": {
+            "value": "有人重复填写",
+            "subject": "读书会签到的手机表格",
+            "polarity": "positive",
+            "attribute": "填写情况",
+            "cardinality": "multi",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。",
+                    "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "原文明确指出手机表格经常有人重复填写，属于当前记录方式的问题。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "49be63ad1d089a245a0de15c9b07bd6eee7bb1767b3d9a702d51a9cd13826f2b",
+              "source_event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8371,
+          "content": "亲子组这次活动的名称是“小灯塔”。",
+          "source_event_ids": [
+            "bf532436-b52b-4a66-9dc6-317db5d0c554"
+          ],
+          "structured_data": {
+            "value": "小灯塔",
+            "subject": "亲子组这次活动",
+            "polarity": "positive",
+            "attribute": "活动名称",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "亲子组这次活动我们叫它小灯塔。",
+                    "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "原文直接说明亲子组这次活动被称为“小灯塔”；“这次”支持当前时间范围，但未提供具体活动日期。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "e634cc8994f04599fee332777e38dc2ba9062ddf3583304382ac96e44a688c25",
+              "source_event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8381,
+          "content": "小灯塔的物料箱已经放进一楼储物柜。",
+          "source_event_ids": [
+            "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+            "bf532436-b52b-4a66-9dc6-317db5d0c554"
+          ],
+          "structured_data": {
+            "value": "一楼储物柜",
+            "subject": "亲子组这次活动的物料箱",
+            "polarity": "positive",
+            "attribute": "存放位置",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。",
+                    "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "亲子组这次活动我们叫它小灯塔。",
+                    "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+                    "memory_id": 8371
+                  }
+                ],
+                "identity": "context",
+                "explanation": "原文明确说明物料箱已放进一楼储物柜；“小灯塔”对应亲子组这次活动需由历史记忆8371确认。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "4051bacb05964a64828878e774c381c22d91f2e5fcba7ee5daec2c0800bf74d7",
+              "source_event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+              "context_memory_ids": [
+                8371
+              ]
+            }
+          }
+        },
+        {
+          "id": 8382,
+          "content": "一楼储物柜的钥匙在前台。",
+          "source_event_ids": [
+            "97745f6d-53d1-4f8b-8e5d-6d9575720243"
+          ],
+          "structured_data": {
+            "value": "前台",
+            "subject": "一楼储物柜的钥匙",
+            "polarity": "positive",
+            "attribute": "位置",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。",
+                    "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "原文直接陈述一楼储物柜的钥匙在前台，实体和位置无需历史上下文。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "1f91fbeed8467a745deb276225916b9a4193c0f9f6775cb01564f38b91fd8665",
+              "source_event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8394,
+          "content": "读书会现在改到东馆一层。",
+          "source_event_ids": [
+            "4c093523-d7cd-4412-b411-640f6f443203",
+            "7ef7cd3e-464e-42d6-88fc-8902ff00c093"
+          ],
+          "structured_data": {
+            "value": "东馆一层",
+            "subject": "读书会",
+            "polarity": "positive",
+            "attribute": "举办地点",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "场地已经调好了，读书会现在改到东馆一层。",
+                    "event_id": "4c093523-d7cd-4412-b411-640f6f443203",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "replacement",
+                    "quote": "读书会原先一直在南馆二层。",
+                    "event_id": "7ef7cd3e-464e-42d6-88fc-8902ff00c093",
+                    "memory_id": 8387
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "新原文直接指明读书会及其现在的地点；旧原文指明同一读书会原先在南馆二层，因此替换举办地点，无须历史身份依据。",
+                "time_supported": true,
+                "replacement_supported": true
+              },
+              "payload_digest": "0d2f8d28b3c2461b2f8ff14c91ba36d91ecf04d5d56f7f442f5aea8a378876e3",
+              "source_event_id": "4c093523-d7cd-4412-b411-640f6f443203",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8410,
+          "content": "周末活动的海报已经印好。",
+          "source_event_ids": [
+            "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+            "628f0ebd-00c9-4160-9c1a-09475521cbc8"
+          ],
+          "structured_data": {
+            "value": "已经印好",
+            "subject": "周末活动的海报",
+            "polarity": "positive",
+            "attribute": "印刷状态",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "海报印好了，我刚从店里领回来。",
+                    "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "周末活动的海报还在等印刷店确认。",
+                    "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+                    "memory_id": 8402
+                  },
+                  {
+                    "role": "replacement",
+                    "quote": "周末活动的海报还在等印刷店确认。",
+                    "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+                    "memory_id": 8402
+                  }
+                ],
+                "identity": "context",
+                "explanation": "新消息称“海报印好了”；8402原文明确是“周末活动的海报还在等印刷店确认”，既确定海报身份，也表明原等待状态已结束。未说明印好的具体时间。",
+                "time_supported": true,
+                "replacement_supported": true
+              },
+              "payload_digest": "fde892eb2d2760d9977da42ff6ad086b92cfd5f373d3fa39642a54eb7ba3a2ef",
+              "source_event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+              "context_memory_ids": [
+                8402
+              ]
+            }
+          }
+        },
+        {
+          "id": 8411,
+          "content": "我刚从印刷店领回周末活动的海报。",
+          "source_event_ids": [
+            "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+            "628f0ebd-00c9-4160-9c1a-09475521cbc8"
+          ],
+          "structured_data": {
+            "value": "从印刷店领回",
+            "object": "周末活动的海报",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "领取物品",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "海报印好了，我刚从店里领回来。",
+                    "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "identity",
+                    "quote": "周末活动的海报还在等印刷店确认。",
+                    "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+                    "memory_id": 8402
+                  }
+                ],
+                "identity": "context",
+                "explanation": "“我刚从店里领回来”明确表示我已领回海报；8402原文确定它是周末活动的海报，并提供印刷店这一地点。‘刚’没有可精确推算的时刻。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "b985b3a4017ea9ac1456e58adee723e06b40efd91a5e2b5bbd9a3e828795fc3e",
+              "source_event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+              "context_memory_ids": [
+                8402
+              ]
+            }
+          }
+        },
+        {
+          "id": 8414,
+          "content": "我暂时不改流程。",
+          "source_event_ids": [
+            "8987fc62-90ae-40f9-a5ea-3171dc71be7e"
+          ],
+          "structured_data": {
+            "value": "暂时不改",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "流程修改安排",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "先不改流程了，剩下的明天再对。",
+                    "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "新原文“先不改流程了”直接表明暂时不改；现有记录没有可确定的旧流程修改安排可供替换。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "4537854e62d25fa7d82f45d0debb7d801c972ff8906d2a4dab411c4656490939",
+              "source_event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+              "context_memory_ids": []
+            }
+          }
+        },
+        {
+          "id": 8415,
+          "content": "我打算明天再对剩下的内容。",
+          "source_event_ids": [
+            "8987fc62-90ae-40f9-a5ea-3171dc71be7e"
+          ],
+          "structured_data": {
+            "value": "明天再对",
+            "object": "剩下的内容",
+            "subject": "user",
+            "polarity": "positive",
+            "attribute": "核对安排",
+            "cardinality": "single",
+            "_semantic_provenance": {
+              "version": 1,
+              "decision": {
+                "evidence": [
+                  {
+                    "role": "fact",
+                    "quote": "先不改流程了，剩下的明天再对。",
+                    "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+                    "memory_id": null
+                  },
+                  {
+                    "role": "time",
+                    "quote": "先不改流程了，剩下的明天再对。",
+                    "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+                    "memory_id": null
+                  }
+                ],
+                "identity": "direct",
+                "explanation": "新原文“剩下的明天再对”支持明天核对的安排，但未说明具体是哪项内容；按消息时间，“明天”是2026年2月10日，未给出结束时刻。",
+                "time_supported": true,
+                "replacement_supported": false
+              },
+              "payload_digest": "f482d9d7566f33ad11c068091eead8e7b64949579cacd9d064d644e153313ff2",
+              "source_event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+              "context_memory_ids": []
+            }
+          }
+        }
+      ],
+      "sources": {
+        "8394": [
+          {
+            "event_id": "4c093523-d7cd-4412-b411-640f6f443203",
+            "content": {
+              "role": "user",
+              "text": "场地已经调好了，读书会现在改到东馆一层。"
+            }
+          },
+          {
+            "event_id": "7ef7cd3e-464e-42d6-88fc-8902ff00c093",
+            "content": {
+              "role": "user",
+              "text": "读书会原先一直在南馆二层。"
+            }
+          }
+        ],
+        "8363": [
+          {
+            "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+            "content": {
+              "role": "user",
+              "text": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。"
+            }
+          }
+        ],
+        "8364": [
+          {
+            "event_id": "bb75e9e6-0bf2-4abe-8a06-538aa6df4b32",
+            "content": {
+              "role": "user",
+              "text": "读书会签到我还是用那本蓝色活页本，手机表格总有人填重。"
+            }
+          }
+        ],
+        "8371": [
+          {
+            "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+            "content": {
+              "role": "user",
+              "text": "亲子组这次活动我们叫它小灯塔。"
+            }
+          }
+        ],
+        "8410": [
+          {
+            "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+            "content": {
+              "role": "user",
+              "text": "周末活动的海报还在等印刷店确认。"
+            }
+          },
+          {
+            "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+            "content": {
+              "role": "user",
+              "text": "海报印好了，我刚从店里领回来。"
+            }
+          }
+        ],
+        "8411": [
+          {
+            "event_id": "628f0ebd-00c9-4160-9c1a-09475521cbc8",
+            "content": {
+              "role": "user",
+              "text": "周末活动的海报还在等印刷店确认。"
+            }
+          },
+          {
+            "event_id": "f2d6ec42-90f5-413b-84ef-b7d854427e03",
+            "content": {
+              "role": "user",
+              "text": "海报印好了，我刚从店里领回来。"
+            }
+          }
+        ],
+        "8382": [
+          {
+            "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+            "content": {
+              "role": "user",
+              "text": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。"
+            }
+          }
+        ],
+        "8381": [
+          {
+            "event_id": "97745f6d-53d1-4f8b-8e5d-6d9575720243",
+            "content": {
+              "role": "user",
+              "text": "小灯塔的物料箱已经放进一楼储物柜，钥匙在前台。"
+            }
+          },
+          {
+            "event_id": "bf532436-b52b-4a66-9dc6-317db5d0c554",
+            "content": {
+              "role": "user",
+              "text": "亲子组这次活动我们叫它小灯塔。"
+            }
+          }
+        ],
+        "8414": [
+          {
+            "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+            "content": {
+              "role": "user",
+              "text": "先不改流程了，剩下的明天再对。"
+            }
+          }
+        ],
+        "8415": [
+          {
+            "event_id": "8987fc62-90ae-40f9-a5ea-3171dc71be7e",
+            "content": {
+              "role": "user",
+              "text": "先不改流程了，剩下的明天再对。"
+            }
+          }
+        ]
+      },
+      "recorded_responses": [
+        "{\"decisions\":[{\"memory_id\":8410,\"role\":\"answer\",\"needs\":[\"周末活动海报已完成印刷的当前进展\"],\"identity\":\"context\",\"bridge_ids\":[],\"source_refs\":[\"E1\",\"E2\"],\"identity_reviewed\":true,\"identity_explanation\":\"E2明确指向周末活动的海报，E1随后说明海报已印好并领回，能够建立同一对象的身份与进展变化。\"},{\"memory_id\":8411,\"role\":\"answer\",\"needs\":[\"周末活动海报已从印刷店领取的当前进展\"],\"identity\":\"context\",\"bridge_ids\":[],\"source_refs\":[\"E3\",\"E4\"],\"identity_reviewed\":true,\"identity_explanation\":\"E4明确指向周末活动的海报，E3说明该海报已印好并从店里领回。\"}],\"answer_plan\":{\"basis\":\"recorded\",\"live_request_quote\":null,\"form\":\"compose\",\"source_refs\":[\"E1\",\"E3\"],\"risks\":[\"multiple_parts\"]}}",
+        "{\"decisions\":[{\"memory_id\":8410,\"role\":\"answer\",\"needs\":[\"周末活动海报当前已印好并从印刷店领回的进展状态\"],\"identity\":\"context\",\"bridge_ids\":[],\"source_refs\":[\"E1\",\"E2\"],\"identity_reviewed\":true,\"identity_explanation\":\"E2明确记载对象是“周末活动的海报”，并说明当时还在等待印刷店确认；同一历史记录中的后续消息E1称“海报印好了，我刚从店里领回来”，因此可将后续已印好并领回的“海报”识别为该周末活动海报。E1的最新状态取代了E2中等待确认的旧状态。\"}],\"answer_plan\":{\"basis\":\"recorded\",\"live_request_quote\":null,\"form\":\"compose\",\"source_refs\":[\"E1\",\"E2\"],\"risks\":[\"identity\",\"conflict\"]}}"
+      ]
+    }
+  ]
+}

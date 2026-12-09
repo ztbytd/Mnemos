@@ -1,0 +1,1080 @@
+{
+  "name": "mnemos-pilot",
+  "version": "0.1-dev",
+  "description": "合成长时记忆评测数据，不代表正式结果。",
+  "write_events": [
+    {
+      "event_id": "pilot-simple_recall-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-01",
+      "session_id": "pilot-simple_recall-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近的园艺植物是薄荷。"
+      },
+      "timestamp": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-01-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-01",
+      "session_id": "pilot-simple_recall-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "这周我在整理书架。"
+      },
+      "timestamp": "2026-01-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-02",
+      "session_id": "pilot-simple_recall-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近的常用终端是Windows Terminal。"
+      },
+      "timestamp": "2026-01-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-02-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-02",
+      "session_id": "pilot-simple_recall-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "最近忙着安排周末的事。"
+      },
+      "timestamp": "2026-01-05T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-03",
+      "session_id": "pilot-simple_recall-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近的午休活动是散步。"
+      },
+      "timestamp": "2026-01-07T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-03-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-03",
+      "session_id": "pilot-simple_recall-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "昨天把桌面文件归档了。"
+      },
+      "timestamp": "2026-01-08T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-04-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-04",
+      "session_id": "pilot-simple_recall-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我最近的手工作品是陶杯。"
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-simple_recall-04-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-04",
+      "session_id": "pilot-simple_recall-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "下次见面可以再细聊。"
+      },
+      "timestamp": "2026-01-11T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-01",
+      "session_id": "pilot-multi_hop-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "水杉计划最终要交付到哈尔滨。"
+      },
+      "timestamp": "2026-01-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-01-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-01",
+      "session_id": "pilot-multi_hop-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另外，海棠手册要交付到南宁。"
+      },
+      "timestamp": "2026-01-14T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-01-event-3",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-01",
+      "session_id": "pilot-multi_hop-01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "海棠手册由孟蓝负责。"
+      },
+      "timestamp": "2026-01-15T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-01-event-4",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-01",
+      "session_id": "pilot-multi_hop-01-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "水杉计划则由丁遥负责。"
+      },
+      "timestamp": "2026-01-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-02",
+      "session_id": "pilot-multi_hop-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "沙丘档案最终要交付到乌鲁木齐。"
+      },
+      "timestamp": "2026-01-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-02-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-02",
+      "session_id": "pilot-multi_hop-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另外，山岚接口要交付到兰州。"
+      },
+      "timestamp": "2026-01-17T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-02-event-3",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-02",
+      "session_id": "pilot-multi_hop-02-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "山岚接口由傅尧负责。"
+      },
+      "timestamp": "2026-01-18T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-02-event-4",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-02",
+      "session_id": "pilot-multi_hop-02-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "沙丘档案则由曹澄负责。"
+      },
+      "timestamp": "2026-01-19T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-03",
+      "session_id": "pilot-multi_hop-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "海棠手册最终要交付到南宁。"
+      },
+      "timestamp": "2026-01-19T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-03-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-03",
+      "session_id": "pilot-multi_hop-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另外，水杉计划要交付到哈尔滨。"
+      },
+      "timestamp": "2026-01-20T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-03-event-3",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-03",
+      "session_id": "pilot-multi_hop-03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "水杉计划由丁遥负责。"
+      },
+      "timestamp": "2026-01-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-03-event-4",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-03",
+      "session_id": "pilot-multi_hop-03-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "海棠手册则由孟蓝负责。"
+      },
+      "timestamp": "2026-01-22T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-04-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-04",
+      "session_id": "pilot-multi_hop-04-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "山岚接口最终要交付到兰州。"
+      },
+      "timestamp": "2026-01-22T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-04-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-04",
+      "session_id": "pilot-multi_hop-04-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "另外，沙丘档案要交付到乌鲁木齐。"
+      },
+      "timestamp": "2026-01-23T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-04-event-3",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-04",
+      "session_id": "pilot-multi_hop-04-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "沙丘档案由曹澄负责。"
+      },
+      "timestamp": "2026-01-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-multi_hop-04-event-4",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-04",
+      "session_id": "pilot-multi_hop-04-session-4",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "山岚接口则由傅尧负责。"
+      },
+      "timestamp": "2026-01-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-01",
+      "session_id": "pilot-temporal-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "手工课教室原来是西楼102。"
+      },
+      "timestamp": "2026-01-25T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-01-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-01",
+      "session_id": "pilot-temporal-01-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "手工课教室现在改为南楼204，之前的安排作废。"
+      },
+      "timestamp": "2026-01-27T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-02",
+      "session_id": "pilot-temporal-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展览讲解时间原来是周六上午。"
+      },
+      "timestamp": "2026-01-28T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-02-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-02",
+      "session_id": "pilot-temporal-02-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展览讲解时间现在改为周日下午，之前的安排作废。"
+      },
+      "timestamp": "2026-01-30T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-03",
+      "session_id": "pilot-temporal-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "图纸审核人原来是孙工。"
+      },
+      "timestamp": "2026-01-31T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-temporal-03-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-03",
+      "session_id": "pilot-temporal-03-session-3",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "图纸审核人现在改为魏工，之前的安排作废。"
+      },
+      "timestamp": "2026-02-02T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-01",
+      "session_id": "pilot-conflict-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到绘画材料，我以前更喜欢水彩。"
+      },
+      "timestamp": "2026-02-03T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-01-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-01",
+      "session_id": "pilot-conflict-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "绘画材料的偏好变了；现在我更喜欢油画棒，不再首选水彩。"
+      },
+      "timestamp": "2026-02-04T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-02",
+      "session_id": "pilot-conflict-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到出门路线，我以前更喜欢河边路。"
+      },
+      "timestamp": "2026-02-06T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-02-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-02",
+      "session_id": "pilot-conflict-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "出门路线的偏好变了；现在我更喜欢林荫路，不再首选河边路。"
+      },
+      "timestamp": "2026-02-07T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-03",
+      "session_id": "pilot-conflict-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "说到听课方式，我以前更喜欢直播。"
+      },
+      "timestamp": "2026-02-09T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-conflict-03-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-03",
+      "session_id": "pilot-conflict-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "听课方式的偏好变了；现在我更喜欢录播，不再首选直播。"
+      },
+      "timestamp": "2026-02-10T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-01",
+      "session_id": "pilot-update-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "手工课教室之前是西楼102。"
+      },
+      "timestamp": "2026-02-12T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-01-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-01",
+      "session_id": "pilot-update-01-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到更新：手工课教室改为南楼204，先前的西楼102已失效。"
+      },
+      "timestamp": "2026-02-13T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-02",
+      "session_id": "pilot-update-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "展览讲解时间之前是周六上午。"
+      },
+      "timestamp": "2026-02-15T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-02-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-02",
+      "session_id": "pilot-update-02-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到更新：展览讲解时间改为周日下午，先前的周六上午已失效。"
+      },
+      "timestamp": "2026-02-16T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-03",
+      "session_id": "pilot-update-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "图纸审核人之前是孙工。"
+      },
+      "timestamp": "2026-02-18T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-update-03-event-2",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-03",
+      "session_id": "pilot-update-03-session-2",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "刚收到更新：图纸审核人改为魏工，先前的孙工已失效。"
+      },
+      "timestamp": "2026-02-19T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-abstention-01-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-01",
+      "session_id": "pilot-abstention-01-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我在准备制作一张海报。"
+      },
+      "timestamp": "2026-02-21T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-abstention-02-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-02",
+      "session_id": "pilot-abstention-02-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我昨天去参观了博物馆。"
+      },
+      "timestamp": "2026-02-24T00:00:00+00:00"
+    },
+    {
+      "event_id": "pilot-abstention-03-event-1",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-03",
+      "session_id": "pilot-abstention-03-session-1",
+      "event_type": "message",
+      "content": {
+        "role": "user",
+        "text": "我开始整理植物照片。"
+      },
+      "timestamp": "2026-02-27T00:00:00+00:00"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "pilot-simple_recall-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-01",
+      "query_text": "我在种什么植物？",
+      "expected_memory_keywords": [
+        [
+          "薄荷"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "薄荷"
+      ],
+      "scenario": "simple_recall",
+      "as_of": "2026-01-03T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-simple_recall-01-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-simple_recall-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-02",
+      "query_text": "我常用哪个终端？",
+      "expected_memory_keywords": [
+        [
+          "Windows Terminal"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "Windows Terminal"
+      ],
+      "scenario": "simple_recall",
+      "as_of": "2026-01-06T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-simple_recall-02-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-simple_recall-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-03",
+      "query_text": "我午休通常做什么？",
+      "expected_memory_keywords": [
+        [
+          "散步"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "散步"
+      ],
+      "scenario": "simple_recall",
+      "as_of": "2026-01-09T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-simple_recall-03-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-simple_recall-04",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-simple_recall-04",
+      "query_text": "我最近在做什么手工？",
+      "expected_memory_keywords": [
+        [
+          "陶杯"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "陶杯"
+      ],
+      "scenario": "simple_recall",
+      "as_of": "2026-01-12T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-simple_recall-04-event-1"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-multi_hop-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-01",
+      "query_text": "之前说的交付到哈尔滨的项目，负责人是谁？",
+      "expected_memory_keywords": [
+        [
+          "水杉计划",
+          "哈尔滨"
+        ],
+        [
+          "水杉计划",
+          "丁遥"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "丁遥"
+      ],
+      "scenario": "multi_hop",
+      "as_of": "2026-01-17T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-multi_hop-01-event-1",
+          "pilot-multi_hop-01-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-multi_hop-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-02",
+      "query_text": "之前说的交付到乌鲁木齐的项目，负责人是谁？",
+      "expected_memory_keywords": [
+        [
+          "沙丘档案",
+          "乌鲁木齐"
+        ],
+        [
+          "沙丘档案",
+          "曹澄"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "曹澄"
+      ],
+      "scenario": "multi_hop",
+      "as_of": "2026-01-20T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-multi_hop-02-event-1",
+          "pilot-multi_hop-02-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-multi_hop-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-03",
+      "query_text": "之前说的交付到南宁的项目，负责人是谁？",
+      "expected_memory_keywords": [
+        [
+          "海棠手册",
+          "南宁"
+        ],
+        [
+          "海棠手册",
+          "孟蓝"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "孟蓝"
+      ],
+      "scenario": "multi_hop",
+      "as_of": "2026-01-23T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-multi_hop-03-event-1",
+          "pilot-multi_hop-03-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-multi_hop-04",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-multi_hop-04",
+      "query_text": "之前说的交付到兰州的项目，负责人是谁？",
+      "expected_memory_keywords": [
+        [
+          "山岚接口",
+          "兰州"
+        ],
+        [
+          "山岚接口",
+          "傅尧"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "傅尧"
+      ],
+      "scenario": "multi_hop",
+      "as_of": "2026-01-26T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-multi_hop-04-event-1",
+          "pilot-multi_hop-04-event-4"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-temporal-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-01",
+      "query_text": "这次改动前，手工课教室是什么？",
+      "expected_memory_keywords": [
+        [
+          "手工课教室",
+          "西楼102"
+        ],
+        [
+          "手工课教室",
+          "南楼204"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "西楼102"
+      ],
+      "scenario": "temporal",
+      "as_of": "2026-01-28T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-temporal-01-event-1",
+          "pilot-temporal-01-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-temporal-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-02",
+      "query_text": "这次改动前，展览讲解时间是什么？",
+      "expected_memory_keywords": [
+        [
+          "展览讲解时间",
+          "周六上午"
+        ],
+        [
+          "展览讲解时间",
+          "周日下午"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "周六上午"
+      ],
+      "scenario": "temporal",
+      "as_of": "2026-01-31T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-temporal-02-event-1",
+          "pilot-temporal-02-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-temporal-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-temporal-03",
+      "query_text": "这次改动前，图纸审核人是什么？",
+      "expected_memory_keywords": [
+        [
+          "图纸审核人",
+          "孙工"
+        ],
+        [
+          "图纸审核人",
+          "魏工"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "孙工"
+      ],
+      "scenario": "temporal",
+      "as_of": "2026-02-03T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-temporal-03-event-1",
+          "pilot-temporal-03-event-2"
+        ],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-conflict-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-01",
+      "query_text": "按我最近说的，绘画材料更偏向什么？",
+      "expected_memory_keywords": [
+        [
+          "绘画材料",
+          "油画棒"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "油画棒"
+      ],
+      "scenario": "conflict",
+      "as_of": "2026-02-05T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-conflict-01-event-2"
+        ],
+        "superseded_keywords": [
+          "水彩"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-conflict-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-02",
+      "query_text": "按我最近说的，出门路线更偏向什么？",
+      "expected_memory_keywords": [
+        [
+          "出门路线",
+          "林荫路"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "林荫路"
+      ],
+      "scenario": "conflict",
+      "as_of": "2026-02-08T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-conflict-02-event-2"
+        ],
+        "superseded_keywords": [
+          "河边路"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-conflict-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-conflict-03",
+      "query_text": "按我最近说的，听课方式更偏向什么？",
+      "expected_memory_keywords": [
+        [
+          "听课方式",
+          "录播"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "录播"
+      ],
+      "scenario": "conflict",
+      "as_of": "2026-02-11T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-conflict-03-event-2"
+        ],
+        "superseded_keywords": [
+          "直播"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-update-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-01",
+      "query_text": "手工课教室现在是什么？",
+      "expected_memory_keywords": [
+        [
+          "手工课教室",
+          "南楼204"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "南楼204"
+      ],
+      "scenario": "update",
+      "as_of": "2026-02-14T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-update-01-event-2"
+        ],
+        "superseded_keywords": [
+          "西楼102"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-update-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-02",
+      "query_text": "展览讲解时间现在是什么？",
+      "expected_memory_keywords": [
+        [
+          "展览讲解时间",
+          "周日下午"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "周日下午"
+      ],
+      "scenario": "update",
+      "as_of": "2026-02-17T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-update-02-event-2"
+        ],
+        "superseded_keywords": [
+          "周六上午"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-update-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-update-03",
+      "query_text": "图纸审核人现在是什么？",
+      "expected_memory_keywords": [
+        [
+          "图纸审核人",
+          "魏工"
+        ]
+      ],
+      "expected_answer_keywords": [
+        "魏工"
+      ],
+      "scenario": "update",
+      "as_of": "2026-02-20T00:00:00+00:00",
+      "expected_abstention": false,
+      "metadata": {
+        "gold_source_event_ids": [
+          "pilot-update-03-event-2"
+        ],
+        "superseded_keywords": [
+          "孙工"
+        ],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-abstention-01",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-01",
+      "query_text": "海报的印刷费用是多少？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "scenario": "abstention",
+      "as_of": "2026-02-22T00:00:00+00:00",
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-abstention-02",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-02",
+      "query_text": "门票编号是什么？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "scenario": "abstention",
+      "as_of": "2026-02-25T00:00:00+00:00",
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    },
+    {
+      "query_id": "pilot-abstention-03",
+      "tenant_id": "eval_pilot",
+      "user_id": "pilot-abstention-03",
+      "query_text": "照片文件的校验和是多少？",
+      "expected_memory_keywords": [],
+      "expected_answer_keywords": [],
+      "scenario": "abstention",
+      "as_of": "2026-02-28T00:00:00+00:00",
+      "expected_abstention": true,
+      "metadata": {
+        "gold_source_event_ids": [],
+        "superseded_keywords": [],
+        "annotation_status": "candidate_unreviewed"
+      }
+    }
+  ],
+  "metadata": {
+    "formal": false,
+    "frozen": false,
+    "human_reviewed": false,
+    "total_events": 45,
+    "total_queries": 20,
+    "scenario_counts": {
+      "simple_recall": 4,
+      "multi_hop": 4,
+      "temporal": 3,
+      "conflict": 3,
+      "update": 3,
+      "abstention": 3
+    }
+  }
+}

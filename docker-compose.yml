@@ -1,0 +1,282 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: mnemos-api
+    command: >-
+      sh -c "alembic upgrade head &&
+      exec uvicorn mnemos.api.main:app --host 0.0.0.0 --port 8000"
+    env_file:
+      - .env
+    environment:
+      # 容器间连接必须使用 Compose 服务名；这些值覆盖 env_file 中的同名项。
+      DATABASE_URL: ${DATABASE_URL:-postgresql://mnemos:mnemos_local_dev_only@postgres:5432/mnemos}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/1}
+    ports:
+      - '8000:8000'
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: mnemos-worker
+    command: >-
+      celery -A mnemos.tasks.worker:celery_app worker
+      --loglevel=info
+      --queues=extraction
+      --concurrency=${CELERY_CONCURRENCY:-4}
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://mnemos:mnemos_local_dev_only@postgres:5432/mnemos}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/1}
+    # 该镜像默认检查 API 的 8000 端口；Worker 不提供 HTTP 服务。
+    healthcheck:
+      disable: true
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  queue-recovery:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: mnemos-queue-recovery
+    command: >-
+      celery -A mnemos.tasks.worker:celery_app worker
+      --loglevel=info
+      --queues=extraction-recovery
+      --concurrency=1
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://mnemos:mnemos_local_dev_only@postgres:5432/mnemos}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/1}
+    healthcheck:
+      disable: true
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  scheduler:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: mnemos-scheduler
+    # 应用目录属于非 root 用户不可写，beat 状态文件放到容器可写的 /tmp。
+    command: >-
+      celery -A mnemos.tasks.worker:celery_app beat
+      --loglevel=info
+      --schedule=/tmp/mnemos-celerybeat-schedule
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://mnemos:mnemos_local_dev_only@postgres:5432/mnemos}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/1}
+    healthcheck:
+      disable: true
+    depends_on:
+      redis:
+        condition: service_healthy
+      queue-recovery:
+        condition: service_started
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  frontend-admin:
+    build:
+      context: ./frontend-admin
+      dockerfile: Dockerfile
+    container_name: mnemos-frontend-admin
+    ports:
+      - '3000:80'
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  frontend-chat:
+    build:
+      context: ./frontend-chat
+      dockerfile: Dockerfile
+    container_name: mnemos-frontend-chat
+    ports:
+      - '3001:80'
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  # PostgreSQL 数据库 (带 pgvector 扩展)
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: mnemos-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mnemos}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mnemos_local_dev_only}
+      POSTGRES_DB: ${POSTGRES_DB:-mnemos}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/init-pgvector.sql:/docker-entrypoint-initdb.d/init-pgvector.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  # Redis 消息队列
+  redis:
+    image: redis:7-alpine
+    container_name: mnemos-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - mnemos-network
+
+  # 管理后台可选的开源基线；默认不启动。
+  mem0-baseline:
+    profiles: ["baseline"]
+    build:
+      context: .
+      dockerfile: evaluation/baselines/mem0_service/Dockerfile
+    env_file:
+      - .env
+    environment:
+      MEM0_DATA_DIR: /data
+      MEM0_LLM_MODEL: ${EXTRACTION_MODEL}
+      MEM0_REASONING_EFFORT: ${EXTRACTION_REASONING_EFFORT:-low}
+      MEM0_EMBEDDING_MODEL: ${EMBEDDING_MODEL}
+      MEM0_EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS}
+      MEM0_UPSTREAM_LLM_BASE_URL: ${EXTRACTION_BASE_URL}
+      MEM0_UPSTREAM_LLM_API_KEY: ${EXTRACTION_API_KEY}
+      MEM0_UPSTREAM_EMBEDDING_BASE_URL: ${OPENAI_BASE_URL}
+      MEM0_UPSTREAM_EMBEDDING_API_KEY: ${OPENAI_API_KEY}
+      MEM0_WRAPPER_API_KEY: ${EVAL_OPEN_SOURCE_API_KEY:-}
+      MEM0_REQUIRE_USAGE: "true"
+      MEM0_UPSTREAM_TIMEOUT: ${EVAL_OPEN_SOURCE_TIMEOUT:-180}
+    volumes:
+      - mem0_baseline_data:/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    networks:
+      - mnemos-network
+
+  # 隔离的非 LLM 测试环境；仅在 --profile test 时创建，不接触业务数据库。
+  postgres-test:
+    profiles: ["test"]
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: mnemos
+      POSTGRES_PASSWORD: mnemos_test
+      POSTGRES_DB: mnemos_test
+    tmpfs:
+      - /var/lib/postgresql/data
+    volumes:
+      - ./scripts/init-pgvector.sql:/docker-entrypoint-initdb.d/init-pgvector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mnemos -d mnemos_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - mnemos-network
+
+  test:
+    profiles: ["test"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: test
+    environment:
+      TESTING: "1"
+      DATABASE_URL: postgresql://mnemos:mnemos_test@postgres-test:5432/mnemos_test
+      TEST_DATABASE_URL: postgresql://mnemos:mnemos_test@postgres-test:5432/mnemos_test
+      REDIS_URL: redis://redis:6379/15
+      CELERY_BROKER_URL: redis://redis:6379/14
+      CELERY_RESULT_BACKEND: redis://redis:6379/13
+      OPENAI_API_KEY: ""
+      # .env 被 .dockerignore 排除, 容器拿不到部署所用的上下文容量。不显式
+      # 提供时 Settings 会回退到 TOKEN_BUDGET，无法测试生产的上下文预算路径。
+      # 此处对齐真实部署值。
+      CHAT_CONTEXT_WINDOW_TOKENS: "1048576"
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+    command: pytest tests/unit tests/mcp --no-cov
+    networks:
+      - mnemos-network
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+  mem0_baseline_data:
+    driver: local
+
+networks:
+  mnemos-network:
+    driver: bridge

@@ -1,0 +1,245 @@
+{
+  "scope": {
+    "tenant_id": "eval_21ef08cce5db_thesis_dialogues",
+    "user_id": "thesis-u05",
+    "agent_id": "frontend-chat"
+  },
+  "source_event_uuid": "382a213f-317f-42b2-b786-22eca60c2750",
+  "source_content": {
+    "role": "user",
+    "text": "摄影小组原定周六下午去老城。"
+  },
+  "source_message_time": "2026-04-08T01:30:00+00:00",
+  "context_memories": [
+    {
+      "id": 7261,
+      "memory_id": "dc06c3cd-822a-4300-a849-981bc7506b70",
+      "tenant_id": "eval_21ef08cce5db_thesis_dialogues",
+      "user_id": "thesis-u05",
+      "agent_id": "frontend-chat",
+      "memory_type": "fact",
+      "content": "老城夜景拍摄计划“灯影”要用的三脚架放在工作室最里面的柜子里。",
+      "structured_data": {
+        "value": "工作室最里面的柜子",
+        "object": "三脚架",
+        "subject": "老城夜景拍摄计划“灯影”",
+        "polarity": "positive",
+        "attribute": "equipment_storage_location",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "灯影要用的三脚架放在工作室最里面的柜子。",
+                "event_id": "c07dda6e-8074-49ea-a807-ef3d189b6a6b",
+                "memory_id": null
+              },
+              {
+                "role": "identity",
+                "quote": "我们给老城夜景拍摄计划起名叫灯影。",
+                "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+                "memory_id": 7259
+              }
+            ],
+            "identity": "context",
+            "explanation": "新消息明确说明三脚架的存放位置；“老城夜景拍摄计划”这一完整实体描述由历史记忆确认，且未改变已有关系。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "05ccea607081a7220f5b1d52e4488cc1266e118464d50fe39123a833069bd951",
+          "source_event_id": "c07dda6e-8074-49ea-a807-ef3d189b6a6b",
+          "context_memory_ids": [
+            7259
+          ]
+        }
+      },
+      "source_event_ids": [
+        "c07dda6e-8074-49ea-a807-ef3d189b6a6b",
+        "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f"
+      ],
+      "confidence": 0.98,
+      "valid_from": "2026-09-29 15:56:12.712453+00:00",
+      "valid_to": null,
+      "fact_time_scope": "current",
+      "assertion_status": null,
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "event_time_from": null,
+      "event_time_to": null
+    },
+    {
+      "id": 7259,
+      "memory_id": "a9fe1872-33c3-4169-91e2-e5182b6f8a97",
+      "tenant_id": "eval_21ef08cce5db_thesis_dialogues",
+      "user_id": "thesis-u05",
+      "agent_id": "frontend-chat",
+      "memory_type": "profile",
+      "content": "老城夜景拍摄计划的名称是“灯影”。",
+      "structured_data": {
+        "value": "灯影",
+        "subject": "老城夜景拍摄计划",
+        "polarity": "positive",
+        "attribute": "name",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "我们给老城夜景拍摄计划起名叫灯影。",
+                "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+                "memory_id": null
+              }
+            ],
+            "identity": "direct",
+            "explanation": "原文直接说明了该拍摄计划的名称，没有涉及时间变化或替换已有名称。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "63154fd7b47848b5fae6df38ffda20a90808284e397654d465e2e564283a5edd",
+          "source_event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+          "context_memory_ids": []
+        }
+      },
+      "source_event_ids": [
+        "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f"
+      ],
+      "confidence": 0.98,
+      "valid_from": "2026-09-29 15:55:32.698156+00:00",
+      "valid_to": null,
+      "fact_time_scope": null,
+      "assertion_status": null,
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "event_time_from": null,
+      "event_time_to": null
+    },
+    {
+      "id": 7252,
+      "memory_id": "7bf256eb-a775-4a31-b358-82593f794a82",
+      "tenant_id": "eval_21ef08cce5db_thesis_dialogues",
+      "user_id": "thesis-u05",
+      "agent_id": "frontend-chat",
+      "memory_type": "fact",
+      "content": "我的街拍照片备份存放在二号硬盘里。",
+      "structured_data": {
+        "value": "二号硬盘",
+        "object": "街拍照片备份",
+        "subject": "user",
+        "polarity": "positive",
+        "attribute": "backup_storage_location",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "街拍照片的备份我放在二号硬盘里。",
+                "event_id": "9e486ef7-86ab-4051-ad2f-b54cc366e7f7",
+                "memory_id": null
+              }
+            ],
+            "identity": "direct",
+            "explanation": "原文直接说明用户将街拍照片的备份存放在二号硬盘里，当前没有可替换的旧记忆。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "cffaa2b7124e1ff52a6277a74aac842298b6826a0a22465c2dde2f563f4415bd",
+          "source_event_id": "9e486ef7-86ab-4051-ad2f-b54cc366e7f7",
+          "context_memory_ids": []
+        }
+      },
+      "source_event_ids": [
+        "9e486ef7-86ab-4051-ad2f-b54cc366e7f7"
+      ],
+      "confidence": 0.98,
+      "valid_from": "2026-09-29 15:54:38.750775+00:00",
+      "valid_to": null,
+      "fact_time_scope": "current",
+      "assertion_status": null,
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "event_time_from": null,
+      "event_time_to": null
+    }
+  ],
+  "original_source_context": [
+    {
+      "event_id": "9e486ef7-86ab-4051-ad2f-b54cc366e7f7",
+      "content": {
+        "role": "user",
+        "text": "街拍照片的备份我放在二号硬盘里。"
+      },
+      "message_time": "2026-04-06T01:06:00+00:00"
+    },
+    {
+      "event_id": "c07dda6e-8074-49ea-a807-ef3d189b6a6b",
+      "content": {
+        "role": "user",
+        "text": "灯影要用的三脚架放在工作室最里面的柜子。"
+      },
+      "message_time": "2026-04-08T01:24:00+00:00"
+    },
+    {
+      "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+      "content": {
+        "role": "user",
+        "text": "我们给老城夜景拍摄计划起名叫灯影。"
+      },
+      "message_time": "2026-04-06T01:12:00+00:00"
+    }
+  ],
+  "run_id": "21ef08cc-e5db-4058-9867-12996819c224",
+  "user_id": "thesis-u05",
+  "dataset_event_id": "thesis-u05-temporal-old",
+  "draft_response": "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"摄影小组原定周六下午去老城。\",\n      \"confidence\": 0.98,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"摄影小组\",\n        \"attribute\": \"planned_destination\",\n        \"value\": \"老城\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      }\n    }\n  ]\n}",
+  "review_responses": [
+    "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"摄影小组原定周六下午去老城。\",\n      \"confidence\": 0.98,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": \"2026-04-11T12:00:00+08:00\",\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"摄影小组\",\n        \"attribute\": \"planned_destination\",\n        \"value\": \"老城\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"direct\",\n        \"evidence\": [\n          {\n            \"event_id\": \"382a213f-317f-42b2-b786-22eca60c2750\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"摄影小组原定周六下午去老城。\"\n          },\n          {\n            \"event_id\": \"382a213f-317f-42b2-b786-22eca60c2750\",\n            \"memory_id\": null,\n            \"role\": \"time\",\n            \"quote\": \"摄影小组原定周六下午去老城。\"\n          }\n        ],\n        \"replacement_supported\": false,\n        \"time_supported\": true,\n        \"explanation\": \"新消息直接说明摄影小组原定周六下午前往老城；结合消息日期，周六为2026年4月11日。\"\n      }\n    }\n  ],\n  \"draft_coverage\": [\n    {\n      \"draft_index\": 0,\n      \"result_indices\": [\n        0\n      ],\n      \"disposition\": \"retained\",\n      \"reason\": \"草稿准确抽取了摄影小组周六下午前往老城的计划事件。\"\n    }\n  ],\n  \"original_checked\": true,\n  \"state_review\": [\n    {\n      \"memory_id\": 7261,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息只描述摄影小组的出行计划，没有改变三脚架的存放位置。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"c07dda6e-8074-49ea-a807-ef3d189b6a6b\",\n          \"quote\": \"灯影要用的三脚架放在工作室最里面的柜子。\"\n        }\n      ]\n    },\n    {\n      \"memory_id\": 7259,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息没有改变老城夜景拍摄计划“灯影”的名称。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"ef52ba1e-39f8-44b2-944b-f1aa22a2a29f\",\n          \"quote\": \"我们给老城夜景拍摄计划起名叫灯影。\"\n        }\n      ]\n    },\n    {\n      \"memory_id\": 7252,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息没有改变街拍照片备份所在的硬盘。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"9e486ef7-86ab-4051-ad2f-b54cc366e7f7\",\n          \"quote\": \"街拍照片的备份我放在二号硬盘里。\"\n        }\n      ]\n    }\n  ]\n}",
+    "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"摄影小组原定周六下午去老城。\",\n      \"confidence\": 0.98,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"摄影小组\",\n        \"attribute\": \"planned_destination\",\n        \"value\": \"老城\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"direct\",\n        \"evidence\": [\n          {\n            \"event_id\": \"382a213f-317f-42b2-b786-22eca60c2750\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"摄影小组原定周六下午去老城。\"\n          },\n          {\n            \"event_id\": \"382a213f-317f-42b2-b786-22eca60c2750\",\n            \"memory_id\": null,\n            \"role\": \"time\",\n            \"quote\": \"摄影小组原定周六下午去老城。\"\n          }\n        ],\n        \"replacement_supported\": false,\n        \"time_supported\": true,\n        \"explanation\": \"原文直接说明摄影小组原定周六下午去老城。原文没有提供可安全转换为绝对日期的事件时间，因此保留周六下午的原文粒度并将事件时间字段置空。\"\n      }\n    }\n  ],\n  \"draft_coverage\": [\n    {\n      \"draft_index\": 0,\n      \"result_indices\": [\n        0\n      ],\n      \"disposition\": \"retained\",\n      \"reason\": \"原始草稿准确抽取了摄影小组周六下午前往老城的计划事件。\"\n    }\n  ],\n  \"original_checked\": true,\n  \"state_review\": [\n    {\n      \"memory_id\": 7261,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息只描述摄影小组的出行计划，没有改变三脚架的存放位置。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"c07dda6e-8074-49ea-a807-ef3d189b6a6b\",\n          \"quote\": \"灯影要用的三脚架放在工作室最里面的柜子。\"\n        }\n      ]\n    },\n    {\n      \"memory_id\": 7259,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息没有改变老城夜景拍摄计划的名称。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"ef52ba1e-39f8-44b2-944b-f1aa22a2a29f\",\n          \"quote\": \"我们给老城夜景拍摄计划起名叫灯影。\"\n        }\n      ]\n    },\n    {\n      \"memory_id\": 7252,\n      \"disposition\": \"retained\",\n      \"result_indices\": [],\n      \"reason\": \"新消息没有改变街拍照片备份所在的硬盘。\",\n      \"evidence\": [\n        {\n          \"event_id\": \"9e486ef7-86ab-4051-ad2f-b54cc366e7f7\",\n          \"quote\": \"街拍照片的备份我放在二号硬盘里。\"\n        }\n      ]\n    }\n  ]\n}"
+  ],
+  "recorded_diagnostics": [
+    [
+      {
+        "path": "state_review[1].evidence[0]",
+        "type": "ValueError",
+        "actual": {
+          "quote": "我们给老城夜景拍摄计划起名叫灯影。",
+          "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22a2a29f"
+        },
+        "message": "状态复核引用了错误来源或非原文片段",
+        "memory_id": 7259,
+        "instruction": "Copy an exact allowed event_id and continuous quote from its original quote_source; do not abbreviate UUIDs or paraphrase.",
+        "allowed_sources": [
+          {
+            "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+            "quote_source": "我们给老城夜景拍摄计划起名叫灯影。"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "path": "state_review[1].evidence[0]",
+        "type": "ValueError",
+        "actual": {
+          "quote": "我们给老城夜景拍摄计划起名叫灯影。",
+          "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22a2a29f"
+        },
+        "message": "状态复核引用了错误来源或非原文片段",
+        "memory_id": 7259,
+        "instruction": "Copy an exact allowed event_id and continuous quote from its original quote_source; do not abbreviate UUIDs or paraphrase.",
+        "allowed_sources": [
+          {
+            "event_id": "ef52ba1e-39f8-44b2-944b-f1aa22b2a29f",
+            "quote_source": "我们给老城夜景拍摄计划起名叫灯影。"
+          }
+        ]
+      }
+    ]
+  ],
+  "fixture_scope": "Actual synthetic-dataset failure and read-only archived originals. Indexed selections in tests are authored; no new live response is claimed."
+}

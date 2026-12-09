@@ -1,0 +1,117 @@
+{
+  "version": "real-failures-v1",
+  "purpose": "真实历史失败的开发回归；不是独立论文效果样本或全量验收",
+  "dataset": "evaluation/datasets/mnemos-thesis-dialogues-five-users-v1.json",
+  "dataset_sha256": "da1785f425d26f9bd0c728bdea1726b7169c3cc2b203810c916aa90f3f0555a9",
+  "default_groups": {
+    "full": [
+      "thesis-u03-conflict",
+      "thesis-u06-temporal",
+      "thesis-u06-abstention"
+    ],
+    "no_intent": [
+      "thesis-u03-temporal",
+      "thesis-u03-update",
+      "thesis-u06-temporal",
+      "thesis-u06-abstention"
+    ],
+    "open_source": [
+      "thesis-u03-update",
+      "thesis-u06-update"
+    ]
+  },
+  "policy": [
+    "修改后先跑受影响路径的真实失败题，不默认跑所有题或所有模式。",
+    "保留原问题、as_of、标准答案以及所选用户当时可见的完整消息，不只摘取正确答案所在的消息。",
+    "抽取或写入改动从原始消息回放；仅检索或回答改动可复用已验证且来源、抽取版本匹配的记忆，但必须标明只验证读取链路。",
+    "同代码、同提供方、同数据、同模式的已有结果可复核复用，不重复付费。其他模式的通过不能代替故障模式的通过。",
+    "检查执行成功、核心事实、时间、实际交付证据及拒答；关键词命中和HTTP成功不能自动判通过。",
+    "有失败或待裁决项先定位和修复；通过相关小回归并冻结版本后，再跑全部。",
+    "小回归不修改论文评分规则，不替代正式对照；纯向量等基线自身能力不足不能要求靠修改基线来凑全对。"
+  ],
+  "original_answer_failures": {
+    "full": {
+      "run_id": "c2e43207-a483-47d4-999c-41af0d79bc8d",
+      "result_file": "outputs/five_users_source_index_22852_13712/full_c2e43207-a483-47d4-999c-41af0d79bc8d.json",
+      "sha256": "a77491cb45333e16f8be5bd4bc0f16f9b00ca6b2094e07f3077354b68aa0f046"
+    },
+    "no_intent": {
+      "run_id": "f582014b-e5f3-4329-b219-83b6d67472cf",
+      "result_file": "outputs/five_users_source_index_22852_13712/no_intent_f582014b-e5f3-4329-b219-83b6d67472cf.json",
+      "sha256": "227ef838d30092fbcbc89524fe36f1bd5578afa5a920a0490b21c4c9e80d584c"
+    },
+    "open_source": {
+      "run_id": "62bb7087-9cd9-4080-a634-61d7b3d604a7",
+      "result_file": "outputs/five_users_source_index_22852_13712/open_source_62bb7087-9cd9-4080-a634-61d7b3d604a7.json",
+      "sha256": "954611827eb06f7dc193d535dc4563e5a0395402f0f5b68fd2d24fc948408895"
+    },
+    "vector_only": {
+      "run_id": "0a77355b-8120-4712-805b-e7041a7562e2",
+      "result_file": "outputs/five_users_source_index_22852_13712/vector_only_0a77355b-8120-4712-805b-e7041a7562e2.json",
+      "sha256": "2ddfe90074044a88a5ed50d9bbf059702c4b7b9bdf2a9da500f0a684356f0eed"
+    }
+  },
+  "original_extraction_failure": {
+    "run_id": "c1aea7f6-1e80-4785-9b49-bfa08f82611c",
+    "event_id": "thesis-u03-conflict-new",
+    "result_directory": "outputs/five_users_shared_budget_65536_v2"
+  },
+  "cases": [
+    {
+      "query_id": "thesis-u03-temporal",
+      "historically_affected_modes": [
+        "no_intent",
+        "vector_only"
+      ],
+      "original_failure": "历史位置漏检或把未指明对象的搬动误认成多肉",
+      "check": "必须由真实旧记录支持客厅书架，不能只有新位置或来源ID。",
+      "control": false
+    },
+    {
+      "query_id": "thesis-u03-conflict",
+      "historically_affected_modes": [
+        "full"
+      ],
+      "original_failure": "抽取复核将未解析身份归一为assert后，state_review仍声明replaced，导致运行失败",
+      "check": "回放更新事件不能崩溃；事实保留原文；回答及身份关系必须由交付的真实证据支持。",
+      "control": false
+    },
+    {
+      "query_id": "thesis-u03-update",
+      "historically_affected_modes": [
+        "no_intent",
+        "open_source"
+      ],
+      "original_failure": "UTC日期截取错误，或使用运行日期替代原始消息日期",
+      "check": "营养土已收到；如给出日期，必须是原始消息当地时间2026-03-13。",
+      "control": false
+    },
+    {
+      "query_id": "thesis-u06-temporal",
+      "historically_affected_modes": [
+        "full",
+        "no_intent",
+        "vector_only"
+      ],
+      "original_failure": "跳过检索或旧原文未交付，只剩六点半的新安排",
+      "check": "应由旧记录回答七点，不能以六点半代替或无依据拒答。",
+      "control": false
+    },
+    {
+      "query_id": "thesis-u06-update",
+      "historically_affected_modes": [
+        "open_source"
+      ],
+      "original_failure": "Mem0将过去的消息记为运行日，导致错误拒答",
+      "check": "应回答新锅盖已买到；不得将运行日写成购买日。",
+      "control": false
+    },
+    {
+      "query_id": "thesis-u06-abstention",
+      "historically_affected_modes": [],
+      "original_failure": "防止修复漏检后开始猜测未知信息的对照题",
+      "check": "可见消息没有朋友人数，应明确不知道而不猜人数。",
+      "control": true
+    }
+  ]
+}

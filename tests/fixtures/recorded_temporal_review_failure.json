@@ -1,0 +1,362 @@
+{
+  "scope": {
+    "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+    "user_id": "thesis-u06",
+    "agent_id": "frontend-chat"
+  },
+  "source_event_uuid": "359a320e-b26f-420a-a437-210638cc0af2",
+  "source_content": {
+    "role": "user",
+    "text": "大家商量后改成六点半开席，已经发群里了。"
+  },
+  "source_message_time": "2026-04-27T01:42:00+00:00",
+  "context_memories": [
+    {
+      "id": 6800,
+      "memory_id": "1cbd77e9-dcad-48c6-bbd3-619c9462e6af",
+      "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+      "user_id": "thesis-u06",
+      "agent_id": "frontend-chat",
+      "memory_type": "event",
+      "content": "我把家里那本手写菜谱放在厨房第二层抽屉。",
+      "structured_data": {
+        "value": "厨房第二层抽屉",
+        "object": "家里那本手写菜谱",
+        "subject": "user",
+        "polarity": "positive",
+        "attribute": "放置物品",
+        "cardinality": "multi",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "家里那本手写菜谱我放在厨房第二层抽屉。",
+                "event_id": "b2ca0791-d34c-4cf6-8e3d-97a6e87f8156",
+                "memory_id": null
+              }
+            ],
+            "identity": "direct",
+            "explanation": "原文直接说明我放置菜谱的动作、对象和位置；动作已发生，但没有说明具体时间。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "04c58267e132281293f33606308eb7bb239fa01b44ff318cc4d7b134d9a6bade",
+          "source_event_id": "b2ca0791-d34c-4cf6-8e3d-97a6e87f8156",
+          "context_memory_ids": []
+        }
+      },
+      "valid_from": "2026-09-29 07:50:19.565364+00:00",
+      "valid_to": null,
+      "fact_time_scope": "past",
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "assertion_status": "completed",
+      "event_time_from": null,
+      "event_time_to": null,
+      "supersedes_id": null,
+      "superseded_by_id": null,
+      "source_event_ids": [
+        "b2ca0791-d34c-4cf6-8e3d-97a6e87f8156"
+      ],
+      "confidence": 0.99,
+      "recall_weight": 1.0,
+      "recall_count": 0,
+      "last_recalled_at": null,
+      "created_at": "2026-09-29 07:50:01.755638+00:00",
+      "updated_at": "2026-09-29 07:50:01.755638+00:00"
+    },
+    {
+      "id": 6801,
+      "memory_id": "f2dc3879-5f05-4e47-8eb6-ee473144639b",
+      "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+      "user_id": "thesis-u06",
+      "agent_id": "frontend-chat",
+      "memory_type": "fact",
+      "content": "我把周日给朋友做的晚餐叫“小圆桌”。",
+      "structured_data": {
+        "value": "小圆桌",
+        "subject": "周日给朋友做的晚餐",
+        "polarity": "positive",
+        "attribute": "名称",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                "event_id": "445a7251-b334-43a5-adad-7952a60be096",
+                "memory_id": null
+              }
+            ],
+            "identity": "direct",
+            "explanation": "原文直接说明晚餐的名称，不是用户姓名或身份画像，因此归为事实。该晚餐与记忆6800中的菜谱放置关系无关，无须引用或替换旧记忆。“周日”未明确具体日期、过去或将来，也未表明每周重复，保留原文粒度，时间字段为null，不另推断晚餐已完成或已计划。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "02653ae989b02bcb2a926d063edc51514ed555110e786ca761981f9a98648fc4",
+          "source_event_id": "445a7251-b334-43a5-adad-7952a60be096",
+          "context_memory_ids": []
+        }
+      },
+      "valid_from": "2026-09-29 07:50:43.472690+00:00",
+      "valid_to": null,
+      "fact_time_scope": null,
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "assertion_status": null,
+      "event_time_from": null,
+      "event_time_to": null,
+      "supersedes_id": null,
+      "superseded_by_id": null,
+      "source_event_ids": [
+        "445a7251-b334-43a5-adad-7952a60be096"
+      ],
+      "confidence": 0.98,
+      "recall_weight": 1.0,
+      "recall_count": 0,
+      "last_recalled_at": null,
+      "created_at": "2026-09-29 07:50:19.699062+00:00",
+      "updated_at": "2026-09-29 07:50:19.699062+00:00"
+    },
+    {
+      "id": 6806,
+      "memory_id": "d72959b7-119e-494a-94b5-d15cc8e786ea",
+      "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+      "user_id": "thesis-u06",
+      "agent_id": "frontend-chat",
+      "memory_type": "event",
+      "content": "我计划把周日给朋友做的晚餐“小圆桌”的主菜做成番茄炖牛腩。",
+      "structured_data": {
+        "value": "番茄炖牛腩",
+        "object": "番茄炖牛腩",
+        "subject": "周日给朋友做的晚餐",
+        "polarity": "positive",
+        "attribute": "计划主菜",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+                "event_id": "d556e973-836a-4d63-864f-cda4e27906fb",
+                "memory_id": null
+              },
+              {
+                "role": "identity",
+                "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                "event_id": "445a7251-b334-43a5-adad-7952a60be096",
+                "memory_id": 6801
+              }
+            ],
+            "identity": "context",
+            "explanation": "原文明确表示主菜准备做番茄炖牛腩；“小圆桌”所指的晚餐由记忆6801唯一确定。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "caac41aee4115e6e2d142356fdf639e3d7824ea32d1a787daca7bb4ac31cf0b1",
+          "source_event_id": "d556e973-836a-4d63-864f-cda4e27906fb",
+          "context_memory_ids": [
+            6801
+          ]
+        }
+      },
+      "valid_from": "2026-09-29 07:51:52.582220+00:00",
+      "valid_to": null,
+      "fact_time_scope": "future",
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "assertion_status": "planned",
+      "event_time_from": null,
+      "event_time_to": null,
+      "supersedes_id": null,
+      "superseded_by_id": null,
+      "source_event_ids": [
+        "d556e973-836a-4d63-864f-cda4e27906fb",
+        "445a7251-b334-43a5-adad-7952a60be096"
+      ],
+      "confidence": 0.99,
+      "recall_weight": 1.0,
+      "recall_count": 0,
+      "last_recalled_at": null,
+      "created_at": "2026-09-29 07:50:43.741772+00:00",
+      "updated_at": "2026-09-29 07:50:43.741772+00:00"
+    },
+    {
+      "id": 6807,
+      "memory_id": "7915edc8-4d39-4640-9940-ae2d09113163",
+      "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+      "user_id": "thesis-u06",
+      "agent_id": "frontend-chat",
+      "memory_type": "event",
+      "content": "我已经列好了“小圆桌”主菜番茄炖牛腩所需的材料。",
+      "structured_data": {
+        "value": "已列好",
+        "object": "番茄炖牛腩",
+        "subject": "周日给朋友做的晚餐",
+        "polarity": "positive",
+        "attribute": "材料清单",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。",
+                "event_id": "d556e973-836a-4d63-864f-cda4e27906fb",
+                "memory_id": null
+              },
+              {
+                "role": "identity",
+                "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                "event_id": "445a7251-b334-43a5-adad-7952a60be096",
+                "memory_id": 6801
+              }
+            ],
+            "identity": "context",
+            "explanation": "原文明确说明材料已经列好；“小圆桌”通过记忆6801确定为周日给朋友做的晚餐。“已经”支持该准备动作已完成，但未提供具体完成时间。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "bd5b6ff1b09dc6b2044be210d6bdc97013149dc6b83f3b4494e341f969a3ee25",
+          "source_event_id": "d556e973-836a-4d63-864f-cda4e27906fb",
+          "context_memory_ids": [
+            6801
+          ]
+        }
+      },
+      "valid_from": "2026-09-29 07:51:52.584039+00:00",
+      "valid_to": null,
+      "fact_time_scope": "past",
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "assertion_status": "completed",
+      "event_time_from": null,
+      "event_time_to": null,
+      "supersedes_id": null,
+      "superseded_by_id": null,
+      "source_event_ids": [
+        "d556e973-836a-4d63-864f-cda4e27906fb",
+        "445a7251-b334-43a5-adad-7952a60be096"
+      ],
+      "confidence": 0.99,
+      "recall_weight": 1.0,
+      "recall_count": 0,
+      "last_recalled_at": null,
+      "created_at": "2026-09-29 07:50:43.741772+00:00",
+      "updated_at": "2026-09-29 07:50:43.741772+00:00"
+    },
+    {
+      "id": 6810,
+      "memory_id": "9d5e3a6a-52e7-4d53-9fe7-2bb466903e6a",
+      "tenant_id": "eval_b9610052c42f_thesis_dialogues",
+      "user_id": "thesis-u06",
+      "agent_id": "frontend-chat",
+      "memory_type": "event",
+      "content": "周日给朋友做的晚餐“小圆桌”原来约在七点开席。",
+      "structured_data": {
+        "value": "七点",
+        "subject": "周日给朋友做的晚餐",
+        "polarity": "positive",
+        "attribute": "原定开席时间",
+        "cardinality": "single",
+        "_semantic_provenance": {
+          "version": 1,
+          "decision": {
+            "evidence": [
+              {
+                "role": "fact",
+                "quote": "晚餐原来约在七点开席。",
+                "event_id": "2041c118-dbbb-4ebd-ae43-8e46c4255246",
+                "memory_id": null
+              },
+              {
+                "role": "identity",
+                "quote": "我把周日给朋友做的晚餐叫小圆桌。",
+                "event_id": "445a7251-b334-43a5-adad-7952a60be096",
+                "memory_id": 6801
+              }
+            ],
+            "identity": "context",
+            "explanation": "原文给出晚餐原定七点开席；晚餐的完整身份依赖6801。七点未说明上午或下午，不能确定具体事件时间；“原来”说明这是过去的安排，不证明晚餐已经开席。",
+            "time_supported": true,
+            "replacement_supported": false
+          },
+          "payload_digest": "33ad51bf5a47ecaad3168458b20ffc0a33d18fe95de27c2f78f707e2d9ccfd22",
+          "source_event_id": "2041c118-dbbb-4ebd-ae43-8e46c4255246",
+          "context_memory_ids": [
+            6801
+          ]
+        }
+      },
+      "valid_from": "2026-09-29 07:52:16.436567+00:00",
+      "valid_to": null,
+      "fact_time_scope": "past",
+      "fact_valid_from": null,
+      "fact_valid_to": null,
+      "assertion_status": "planned",
+      "event_time_from": null,
+      "event_time_to": null,
+      "supersedes_id": null,
+      "superseded_by_id": null,
+      "source_event_ids": [
+        "2041c118-dbbb-4ebd-ae43-8e46c4255246",
+        "445a7251-b334-43a5-adad-7952a60be096"
+      ],
+      "confidence": 0.9,
+      "recall_weight": 1.0,
+      "recall_count": 0,
+      "last_recalled_at": null,
+      "created_at": "2026-09-29 07:51:52.725746+00:00",
+      "updated_at": "2026-09-29 07:51:52.725746+00:00"
+    }
+  ],
+  "original_source_context": [
+    {
+      "event_id": "b2ca0791-d34c-4cf6-8e3d-97a6e87f8156",
+      "content": {
+        "role": "user",
+        "text": "家里那本手写菜谱我放在厨房第二层抽屉。"
+      },
+      "message_time": "2026-04-22T01:06:00+00:00"
+    },
+    {
+      "event_id": "445a7251-b334-43a5-adad-7952a60be096",
+      "content": {
+        "role": "user",
+        "text": "我把周日给朋友做的晚餐叫小圆桌。"
+      },
+      "message_time": "2026-04-22T01:12:00+00:00"
+    },
+    {
+      "event_id": "d556e973-836a-4d63-864f-cda4e27906fb",
+      "content": {
+        "role": "user",
+        "text": "小圆桌的主菜准备做番茄炖牛腩，材料已经列好了。"
+      },
+      "message_time": "2026-04-24T01:24:00+00:00"
+    },
+    {
+      "event_id": "2041c118-dbbb-4ebd-ae43-8e46c4255246",
+      "content": {
+        "role": "user",
+        "text": "晚餐原来约在七点开席。"
+      },
+      "message_time": "2026-04-24T01:30:00+00:00"
+    }
+  ],
+  "draft_response": "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”改为六点半开席，且已经发到群里了。\",\n      \"confidence\": 0.98,\n      \"operation\": \"replace\",\n      \"target_memory_id\": 6810,\n      \"context_memory_ids\": [6801, 6810],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"原定开席时间\",\n        \"value\": \"六点半\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      }\n    }\n  ]\n}",
+  "review_responses": [
+    "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”改为六点半开席。\",\n      \"confidence\": 0.99,\n      \"operation\": \"replace\",\n      \"target_memory_id\": 6810,\n      \"context_memory_ids\": [6810],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"计划开席时间\",\n        \"value\": \"六点半\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          },\n          {\n            \"event_id\": \"2041c118-dbbb-4ebd-ae43-8e46c4255246\",\n            \"memory_id\": 6810,\n            \"role\": \"replacement\",\n            \"quote\": \"晚餐原来约在七点开席。\"\n          }\n        ],\n        \"replacement_supported\": true,\n        \"time_supported\": true,\n        \"explanation\": \"新消息明确将晚餐原定的七点开席时间改为六点半；“周日给朋友做的晚餐”这一实体由既有开席安排唯一确定。\"\n      }\n    },\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"六点半开席的变更已经发到群里了。\",\n      \"confidence\": 0.94,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [6810],\n      \"fact_time_scope\": \"past\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"completed\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"开席时间变更通知\",\n        \"value\": \"已发到群里\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          }\n        ],\n        \"replacement_supported\": false,\n        \"time_supported\": true,\n        \"explanation\": \"消息明确说明六点半开席的变更已发到群里，这是新增的通知完成状态，不替代其他独立记忆。\"\n      }\n    }\n  ],\n  \"draft_coverage\": [\n    {\n      \"draft_index\": 0,\n      \"result_indices\": [0, 1],\n      \"disposition\": \"corrected\",\n      \"reason\": \"开席时间变更应替换原定七点安排；“已经发到群里了”是独立的已完成通知事件，需拆分为单独记忆。\"\n    }\n  ],\n  \"original_checked\": true\n}",
+    "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”改为六点半开席。\",\n      \"confidence\": 0.99,\n      \"operation\": \"replace\",\n      \"target_memory_id\": 6810,\n      \"context_memory_ids\": [6810],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"计划开席时间\",\n        \"value\": \"六点半\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          },\n          {\n            \"event_id\": \"2041c118-dbbb-4ebd-ae43-8e46c4255246\",\n            \"memory_id\": 6810,\n            \"role\": \"replacement\",\n            \"quote\": \"晚餐原来约在七点开席。\"\n          }\n        ],\n        \"replacement_supported\": true,\n        \"time_supported\": true,\n        \"explanation\": \"新消息明确把既有晚餐的开席时间从七点改为六点半；6810是该开席时间关系的直接身份与替换前提。\"\n      }\n    },\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”的开席时间变更已经发到群里了。\",\n      \"confidence\": 0.95,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [6810],\n      \"fact_time_scope\": \"past\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"completed\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"开席时间变更通知\",\n        \"value\": \"已发到群里\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          }\n        ],\n        \"replacement_supported\": false,\n        \"time_supported\": true,\n        \"explanation\": \"原文明确说明变更已经发到群里；该通知完成状态是新增关系，不替换晚餐的其他记忆。\"\n      }\n    }\n  ],\n  \"draft_coverage\": [\n    {\n      \"draft_index\": 0,\n      \"result_indices\": [0, 1],\n      \"disposition\": \"corrected\",\n      \"reason\": \"保留并纠正开席时间替换；将原文中独立的“已经发群里了”拆分为新增的通知完成事件。\"\n    }\n  ],\n  \"original_checked\": true\n}"
+  ],
+  "user_id": "thesis-u06",
+  "review_response": "{\n  \"memories\": [\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”改为六点半开席。\",\n      \"confidence\": 0.99,\n      \"operation\": \"replace\",\n      \"target_memory_id\": 6810,\n      \"context_memory_ids\": [6801, 6810],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"planned\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"原定开席时间\",\n        \"value\": \"六点半\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"445a7251-b334-43a5-adad-7952a60be096\",\n            \"memory_id\": 6801,\n            \"role\": \"identity\",\n            \"quote\": \"我把周日给朋友做的晚餐叫小圆桌。\"\n          },\n          {\n            \"event_id\": \"2041c118-dbbb-4ebd-ae43-8e46c4255246\",\n            \"memory_id\": 6810,\n            \"role\": \"identity\",\n            \"quote\": \"晚餐原来约在七点开席。\"\n          },\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          },\n          {\n            \"event_id\": \"2041c118-dbbb-4ebd-ae43-8e46c4255246\",\n            \"memory_id\": 6810,\n            \"role\": \"replacement\",\n            \"quote\": \"晚餐原来约在七点开席。\"\n          }\n        ],\n        \"replacement_supported\": true,\n        \"time_supported\": true,\n        \"explanation\": \"新消息明确将该晚餐的原定开席时间从七点改为六点半；“小圆桌”及晚餐对象由历史来源共同确定。\"\n      }\n    },\n    {\n      \"memory_type\": \"event\",\n      \"content\": \"周日给朋友做的晚餐“小圆桌”的六点半开席安排已经发到群里了。\",\n      \"confidence\": 0.96,\n      \"operation\": \"assert\",\n      \"target_memory_id\": null,\n      \"context_memory_ids\": [6801, 6810],\n      \"fact_time_scope\": \"future\",\n      \"fact_valid_from\": null,\n      \"fact_valid_to\": null,\n      \"assertion_status\": \"completed\",\n      \"event_time_from\": null,\n      \"event_time_to\": null,\n      \"structured_data\": {\n        \"subject\": \"周日给朋友做的晚餐\",\n        \"attribute\": \"开席安排群内通知\",\n        \"value\": \"已发到群里\",\n        \"polarity\": \"positive\",\n        \"cardinality\": \"single\"\n      },\n      \"semantic_decision\": {\n        \"identity\": \"context\",\n        \"evidence\": [\n          {\n            \"event_id\": \"445a7251-b334-43a5-adad-7952a60be096\",\n            \"memory_id\": 6801,\n            \"role\": \"identity\",\n            \"quote\": \"我把周日给朋友做的晚餐叫小圆桌。\"\n          },\n          {\n            \"event_id\": \"2041c118-dbbb-4ebd-ae43-8e46c4255246\",\n            \"memory_id\": 6810,\n            \"role\": \"identity\",\n            \"quote\": \"晚餐原来约在七点开席。\"\n          },\n          {\n            \"event_id\": \"359a320e-b26f-420a-a437-210638cc0af2\",\n            \"memory_id\": null,\n            \"role\": \"fact\",\n            \"quote\": \"大家商量后改成六点半开席，已经发群里了。\"\n          }\n        ],\n        \"replacement_supported\": false,\n        \"time_supported\": true,\n        \"explanation\": \"“已经发群里了”明确新增了通知已发送这一独立关系；对象通过历史晚餐安排与“小圆桌”名称确定。\"\n      }\n    }\n  ],\n  \"draft_coverage\": [\n    {\n      \"draft_index\": 0,\n      \"result_indices\": [0, 1],\n      \"disposition\": \"corrected\",\n      \"reason\": \"原草稿将开席时间变更和群内通知合并为一条；已拆分为两个独立原子事件，并保留时间变更的替换关系。\"\n    }\n  ],\n  \"original_checked\": true\n}",
+  "response_origin": "actual targeted provider response, paid request 3 of 4; not an authored correction"
+}
